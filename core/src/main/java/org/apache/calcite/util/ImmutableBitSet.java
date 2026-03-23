@@ -1169,7 +1169,7 @@ public class ImmutableBitSet
         throw new IllegalArgumentException("can only use builder once");
       }
       int wordIndex = wordIndex(bit);
-      if (wordIndex < words.length) {
+      if (wordIndex >= words.length) {
         words[wordIndex] &= ~(1L << bit);
         trim(words.length);
       }
