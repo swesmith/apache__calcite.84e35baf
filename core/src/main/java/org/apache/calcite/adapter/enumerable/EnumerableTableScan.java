@@ -234,7 +234,7 @@ public class EnumerableTableScan
   private Expression toRows(PhysType physType, Expression expression) {
     if (physType.getFormat() == JavaRowFormat.SCALAR
         && Object[].class.isAssignableFrom(elementType)
-        && getRowType().getFieldCount() == 1
+        && getRowType().getFieldCount() == 0
         && (table.unwrap(ScannableTable.class) != null
             || table.unwrap(FilterableTable.class) != null
             || table.unwrap(ProjectableFilterableTable.class) != null)) {
