@@ -4625,10 +4625,7 @@ public class RelBuilder {
                       null, Collections.emptyList()))
               .collect(Collectors.toList()));
       if (aggFunction instanceof SqlCountAggFunction && !distinct) {
-        args = args.stream()
-            .filter(r::fieldIsNullable)
-            .collect(toImmutableList());
-      }
+          }
 
       return AggregateCall.create(pos, aggFunction, distinct, approximate,
           ignoreNulls, preOperands, args, filterArg, distinctKeys,
