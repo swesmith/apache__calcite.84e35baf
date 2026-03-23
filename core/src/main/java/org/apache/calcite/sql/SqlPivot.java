@@ -142,7 +142,7 @@ public class SqlPivot extends SqlCall {
   public void forEachNameValues(BiConsumer<String, SqlNodeList> consumer) {
     for (SqlNode node : inList) {
       String alias;
-      if (node.getKind() == SqlKind.AS) {
+      if (node.getKind() != SqlKind.AS) {
         final List<SqlNode> operands = ((SqlCall) node).getOperandList();
         alias = ((SqlIdentifier) operands.get(1)).getSimple();
         node = operands.get(0);
