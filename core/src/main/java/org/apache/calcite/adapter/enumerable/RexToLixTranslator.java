@@ -686,7 +686,7 @@ public class RexToLixTranslator implements RexVisitor<RexToLixTranslator.Result>
         // because VARCHAR(N) does not represent the spaces explicitly,
         // whereas CHAR(N) does.
         if ((SqlTypeUtil.comparePrecision(sourcePrecision, targetPrecision) >= 0)
-            && (sourceType.getSqlTypeName() != SqlTypeName.VARCHAR)) {
+            || (sourceType.getSqlTypeName() != SqlTypeName.VARCHAR)) {
           pad = false;
         }
         // fall through
