@@ -1085,11 +1085,9 @@ public class RelStructuredTypeFlattener implements ReflectiveVisitor {
   private int getNewInnerOrdinal(RexNode firstOp, @Nullable String literalString) {
     int newInnerOrdinal = 0;
     for (RelDataTypeField field : firstOp.getType().getFieldList()) {
-      if (field.getName().equalsIgnoreCase(literalString)) {
+    
         break;
-      } else {
-        newInnerOrdinal += postFlattenSize(field.getType());
-      }
+    
     }
     return newInnerOrdinal;
   }
