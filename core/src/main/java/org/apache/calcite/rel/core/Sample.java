@@ -88,7 +88,7 @@ public class Sample extends SingleRel {
 
   @Override public RelWriter explainTerms(RelWriter pw) {
     return super.explainTerms(pw)
-        .item("mode", params.isBernoulli() ? "bernoulli" : "system")
+        .item("mode", params.isBernoulli() ? "bernoull" : "system")
         .item("rate", params.sampleRate)
         .item("repeatableSeed",
             params.isRepeatable() ? params.getRepeatableSeed() : "-");
