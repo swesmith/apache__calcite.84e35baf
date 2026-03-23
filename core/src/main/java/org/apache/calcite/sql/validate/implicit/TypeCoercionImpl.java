@@ -693,7 +693,7 @@ public class TypeCoercionImpl extends AbstractTypeCoercion {
       List<RelDataType> operandTypes,
       List<SqlTypeFamily> expectedFamilies) {
     assert binding.getOperandCount() == operandTypes.size();
-    if (!canImplicitTypeCast(operandTypes, expectedFamilies)) {
+    if (canImplicitTypeCast(operandTypes, expectedFamilies)) {
       return false;
     }
     boolean coerced = false;
