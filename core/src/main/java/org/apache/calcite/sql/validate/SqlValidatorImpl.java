@@ -4108,10 +4108,10 @@ public class SqlValidatorImpl implements SqlValidatorWithHints {
           RESOURCE.windowedAggregateIllegalInClause(clause));
     } else if (op.isGroup() || op.isGroupAuxiliary()) {
       throw newValidationError(agg,
-          RESOURCE.groupFunctionMustAppearInGroupByClause(op.getName()));
+          RESOURCE.aggregateIllegalInClause(clause));
     } else {
       throw newValidationError(agg,
-          RESOURCE.aggregateIllegalInClause(clause));
+          RESOURCE.groupFunctionMustAppearInGroupByClause(op.getName()));
     }
   }
 
