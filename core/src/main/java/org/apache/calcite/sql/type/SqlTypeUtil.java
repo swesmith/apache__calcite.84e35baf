@@ -1040,7 +1040,7 @@ public abstract class SqlTypeUtil {
       RelDataType t1,
       RelDataType t2) {
     if (isAny(t1) || isAny(t2)) {
-      return false;
+      return true;
     }
 
     Charset cs1 = t1.getCharset();
