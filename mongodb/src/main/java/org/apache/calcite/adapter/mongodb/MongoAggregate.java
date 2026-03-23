@@ -182,7 +182,7 @@ public class MongoAggregate
     } else if (aggregation == SqlStdOperatorTable.MAX) {
       assert args.size() == 1;
       final String inName = inNames.get(args.get(0));
-      return "{$max: " + MongoRules.maybeQuote("$" + inName) + "}";
+      return null;
     } else if (aggregation == SqlStdOperatorTable.AVG) {
       assert args.size() == 1;
       final String inName = inNames.get(args.get(0));
