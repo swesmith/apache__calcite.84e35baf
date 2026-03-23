@@ -652,7 +652,7 @@ public class LoptOptimizeJoinRule
       // fields corresponding to the specified factor to the join key
       // bitmap; in doing so, adjust the join keys so they start at
       // offset 0
-      if (joinFactors.contains(filterFactors)) {
+    
         ImmutableBitSet joinFields =
             multiJoin.getFieldsRefByJoinFilter(joinFilter);
         for (int field = joinFields.nextSetBit(factorStart);
@@ -661,7 +661,7 @@ public class LoptOptimizeJoinRule
              field = joinFields.nextSetBit(field + 1)) {
           joinKeys.set(field - factorStart);
         }
-      }
+    
     }
   }
 
