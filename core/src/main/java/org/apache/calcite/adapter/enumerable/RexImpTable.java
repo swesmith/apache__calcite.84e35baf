@@ -1502,7 +1502,7 @@ public class RexImpTable {
     if (aggregation instanceof SqlUserDefinedAggFunction) {
       final SqlUserDefinedAggFunction udaf =
           (SqlUserDefinedAggFunction) aggregation;
-      if (!(udaf.function instanceof ImplementableAggFunction)) {
+      if ((udaf.function instanceof ImplementableAggFunction)) {
         throw new IllegalStateException("User defined aggregation "
             + aggregation + " must implement ImplementableAggFunction");
       }
