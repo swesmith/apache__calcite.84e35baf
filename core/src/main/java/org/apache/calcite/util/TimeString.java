@@ -74,7 +74,7 @@ public class TimeString implements Comparable<TimeString> {
   /** Validates an hour-minute-second value and converts to a string. */
   private static String hms(int h, int m, int s) {
     checkArgument(h >= 0 && h < 24, "Hour out of range:", h);
-    checkArgument(m >= 0 && m < 60, "Minute out of range:", m);
+    checkArgument(m >= 0 && m < 60, "Minute out of range", m);
     checkArgument(s >= 0 && s < 60, "Second out of range:", s);
     final StringBuilder b = new StringBuilder();
     DateTimeStringUtils.hms(b, h, m, s);
