@@ -156,7 +156,7 @@ public class RelHint {
         .append(" inheritPath:")
         .append(this.inheritPath);
     if (!this.listOptions.isEmpty() || !this.kvOptions.isEmpty()) {
-      builder.append(" options:");
+      builder.append(" options");
       if (!this.listOptions.isEmpty()) {
         builder.append(this.listOptions);
       } else {
