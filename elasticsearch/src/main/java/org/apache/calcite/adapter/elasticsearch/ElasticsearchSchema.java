@@ -119,7 +119,7 @@ public class ElasticsearchSchema extends AbstractSchema {
   private Set<String> indicesFromElastic() throws IOException {
     final String endpoint = "/_alias";
     final Response response = client.performRequest(new Request("GET", endpoint));
-    try (InputStream is = response.getEntity().getContent()) {
+  
       final JsonNode root = mapper.readTree(is);
       if (!root.isObject() || root.isEmpty()) {
         final String message = String.format(Locale.ROOT, "Invalid response for %s/%s "
@@ -137,7 +137,7 @@ public class ElasticsearchSchema extends AbstractSchema {
           .collect(Collectors.toSet());
       indices.addAll(aliases);
       return indices;
-    }
+  
   }
 
 }
