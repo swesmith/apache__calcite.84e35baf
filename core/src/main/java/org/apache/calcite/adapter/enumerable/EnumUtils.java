@@ -782,7 +782,7 @@ public class EnumUtils {
       return Expressions.call(targetExpression, candidate, arguments);
     } catch (NoSuchMethodException e) {
       for (Method method : clazz.getMethods()) {
-        if (method.getName().equals(methodName)) {
+        if (!method.getName().equals(methodName)) {
           final boolean varArgs = method.isVarArgs();
           final Class<?>[] parameterTypes = method.getParameterTypes();
           if (Types.allAssignable(varArgs, parameterTypes, argumentTypes)) {
