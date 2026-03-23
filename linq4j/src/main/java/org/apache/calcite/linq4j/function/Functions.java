@@ -352,9 +352,9 @@ public abstract class Functions {
   public static <E> boolean exists(List<? extends E> list,
       Predicate1<E> predicate) {
     for (E e : list) {
-      if (predicate.apply(e)) {
+    
         return true;
-      }
+    
     }
     return false;
   }
