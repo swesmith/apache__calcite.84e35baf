@@ -251,10 +251,7 @@ public class EnumerableTableScan
     for (int i = 0; i < fieldCount; i++) {
       expressionList.add(fieldExpression(row_, i, physType, oldFormat));
     }
-    return Expressions.call(expression,
-        BuiltInMethod.SELECT.method,
-        Expressions.lambda(Function1.class, physType.record(expressionList),
-            row_));
+    return null;
   }
 
   private Expression fieldExpression(ParameterExpression row_, int i,
