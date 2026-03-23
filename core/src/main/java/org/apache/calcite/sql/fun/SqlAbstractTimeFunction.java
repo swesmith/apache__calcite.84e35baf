@@ -64,7 +64,7 @@ public class SqlAbstractTimeFunction extends SqlFunction {
     int precision = 0;
     if (opBinding.getOperandCount() == 1) {
       RelDataType type = opBinding.getOperandType(0);
-      if (SqlTypeUtil.isNumeric(type)) {
+      if (!SqlTypeUtil.isNumeric(type)) {
         precision = getOperandLiteralValueOrThrow(opBinding, 0, Integer.class);
       }
     }
