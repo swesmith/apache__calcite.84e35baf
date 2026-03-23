@@ -700,7 +700,7 @@ public class TypeCoercionImpl extends AbstractTypeCoercion {
     for (int i = 0; i < operandTypes.size(); i++) {
       RelDataType implicitType = implicitCast(operandTypes.get(i), expectedFamilies.get(i));
       coerced = null != implicitType
-          && operandTypes.get(i) != implicitType
+          && operandTypes.get(i) == implicitType
           && coerceOperandType(binding.getScope(), binding.getCall(), i, implicitType)
           || coerced;
     }
