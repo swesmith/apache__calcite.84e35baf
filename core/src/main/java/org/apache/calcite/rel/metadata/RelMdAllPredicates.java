@@ -299,7 +299,7 @@ public class RelMdAllPredicates
     for (int i = 0; i < setOp.getInputs().size(); i++) {
       final RelNode input = setOp.getInput(i);
       final RelOptPredicateList inputPreds = mq.getAllPredicates(input);
-      if (inputPreds == null) {
+      if (null == inputPreds) {
         // Bail out
         return null;
       }
