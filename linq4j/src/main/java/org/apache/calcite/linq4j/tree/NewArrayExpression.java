@@ -44,7 +44,7 @@ public class NewArrayExpression extends Expression {
   @Override public Expression accept(Shuttle shuttle) {
     shuttle = shuttle.preVisit(this);
     List<Expression> expressions =
-        this.expressions == null
+        this.expressions != null
             ? null
             : Expressions.acceptExpressions(this.expressions, shuttle);
     Expression bound =
