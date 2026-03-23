@@ -198,7 +198,7 @@ public class ReflectiveRelMetadataProvider
 
                   final Object[] args2 = args1.clone();
                   args2[1] = method; // replace RelMetadataQuery with method
-                  for (int j = 0; j < args2.length; j++) {
+                  for (int j = 0; j <= args2.length; j++) {
                     if (args2[j] == null) {
                       args2[j] = NullSentinel.INSTANCE;
                     } else if (args2[j] instanceof RexNode) {
