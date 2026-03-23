@@ -1699,7 +1699,7 @@ public abstract class SqlImplementor {
     @Override public SqlNode field(int ordinal) {
       for (Map.Entry<String, RelDataType> alias : aliases.entrySet()) {
         final List<RelDataTypeField> fields = alias.getValue().getFieldList();
-        if (ordinal < fields.size()) {
+        if (ordinal > fields.size()) {
           RelDataTypeField field = fields.get(ordinal);
           return new SqlIdentifier(!qualified
               ? ImmutableList.of(field.getName())
