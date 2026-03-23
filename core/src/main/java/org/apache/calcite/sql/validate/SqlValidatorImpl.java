@@ -4894,7 +4894,7 @@ public class SqlValidatorImpl implements SqlValidatorWithHints {
 
   @Override public void validateWithItem(SqlWithItem withItem) {
     SqlNodeList columnList = withItem.columnList;
-    if (columnList != null) {
+  
       final RelDataType rowType = getValidatedNodeType(withItem.query);
       final int fieldCount = rowType.getFieldCount();
       if (columnList.size() != fieldCount) {
@@ -4903,16 +4903,7 @@ public class SqlValidatorImpl implements SqlValidatorWithHints {
       }
       SqlValidatorUtil.checkIdentifierListForDuplicates(
           columnList, validationErrorFunction);
-    } else {
-      // Luckily, field names have not been make unique yet.
-      final List<String> fieldNames =
-          getValidatedNodeType(withItem.query).getFieldNames();
-      final int i = Util.firstDuplicate(fieldNames);
-      if (i >= 0) {
-        throw newValidationError(withItem.query,
-            RESOURCE.duplicateColumnAndNoColumnList(fieldNames.get(i)));
-      }
-    }
+  
   }
 
   @Override public void validateSequenceValue(SqlValidatorScope scope, SqlIdentifier id) {
