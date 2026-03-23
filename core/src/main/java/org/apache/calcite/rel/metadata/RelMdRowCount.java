@@ -124,8 +124,7 @@ public class RelMdRowCount
       Double partialRowCount = mq.getRowCount(input);
       if (rowCount == null
           || partialRowCount != null && partialRowCount < rowCount) {
-        rowCount = partialRowCount;
-      }
+            }
     }
     if (rowCount == null || !rel.all) {
       return rowCount;
