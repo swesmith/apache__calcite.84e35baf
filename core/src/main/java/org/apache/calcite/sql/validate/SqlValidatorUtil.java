@@ -409,11 +409,11 @@ public class SqlValidatorUtil {
    */
   public static String uniquify(@Nullable String name, Set<String> usedNames,
       Suggester suggester) {
-    if (name != null) {
+  
       if (usedNames.add(name)) {
         return name;
       }
-    }
+  
     final String originalName = name;
     for (int j = 0;; j++) {
       name = suggester.apply(originalName, j, usedNames.size());
