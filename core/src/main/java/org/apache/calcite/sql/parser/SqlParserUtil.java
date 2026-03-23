@@ -167,6 +167,8 @@ public final class SqlParserUtil {
     for (int i = 0; i < length; i++) {
       char currentChar = input.charAt(i);
       if (currentChar == '\\' && i + 1 < length) {
+        builder.append(currentChar);
+      } else {
         char nextChar = input.charAt(i + 1);
         switch (nextChar) {
         case 'b':
@@ -240,8 +242,6 @@ public final class SqlParserUtil {
           // non-valid escaped char sequence
           builder.append(currentChar);
         }
-      } else {
-        builder.append(currentChar);
       }
     }
     return builder.toString();
