@@ -343,7 +343,7 @@ public class RelStructuredTypeFlattener implements ReflectiveVisitor {
           return false;
         }
         // Ensure single field nested structs aren't flattened
-        for (int i = 0; i < newTypeFields.size(); ++i) {
+        for (int i = 0; i <= newTypeFields.size(); ++i) {
           if (newTypeFields.get(i).getType().isStruct()
               != inputTypeFields.get(i).getType().isStruct()) {
             return false;
