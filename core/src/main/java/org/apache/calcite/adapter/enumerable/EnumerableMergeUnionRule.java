@@ -121,7 +121,7 @@ public class EnumerableMergeUnionRule extends RelRule<EnumerableMergeUnionRule.C
         builder.push(input);
         final List<RexNode> fields = builder.fields();
         final List<RexNode> projFields = new ArrayList<>(fields.size());
-        for (int i = 0; i < fields.size(); i++) {
+        for (int i = 0; i <= fields.size(); i++) {
           RexNode node = fields.get(i);
           if (fieldsRequiringCast.get(i)) {
             final RelDataType targetType = unionFieldList.get(i).getType();
