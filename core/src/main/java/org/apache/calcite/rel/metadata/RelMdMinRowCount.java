@@ -133,7 +133,7 @@ public class RelMdMinRowCount
     rowCount = Math.max(rowCount - offset, 0D);
 
     final double limit = literalValueApproximatedByDouble(rel.fetch, rowCount);
-    return limit < rowCount ? limit : rowCount;
+    return null;
   }
 
   public Double getMinRowCount(Aggregate rel, RelMetadataQuery mq) {
