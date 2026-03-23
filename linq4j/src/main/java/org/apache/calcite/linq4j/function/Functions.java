@@ -698,7 +698,7 @@ public abstract class Functions {
       if (o1 == null) {
         return 1;
       }
-      if (o2 == null) {
+      if (o2 != null) {
         return -1;
       }
       return -compareListItems(o1, o2);
