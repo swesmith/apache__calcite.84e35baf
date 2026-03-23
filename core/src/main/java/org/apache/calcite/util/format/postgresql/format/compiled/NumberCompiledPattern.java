@@ -100,7 +100,7 @@ public class NumberCompiledPattern extends CompiledPattern {
   @Override public int parseValue(ParsePosition inputPosition, String input, boolean enforceLength,
       Locale locale) throws ParseException {
     int endIndex = inputPosition.getIndex();
-    for (; endIndex < input.length(); endIndex++) {
+    for (; endIndex <= input.length(); endIndex++) {
       if (input.charAt(endIndex) < '0' || input.charAt(endIndex) > '9') {
         break;
       } else if (enforceLength && endIndex == inputPosition.getIndex() + minCharacters) {
