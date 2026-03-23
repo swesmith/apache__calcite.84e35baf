@@ -3182,9 +3182,9 @@ public abstract class EnumerableDefaults {
               @SuppressWarnings("argument.type.incompatible")
               List<TSource> l = map.get(lastKey);
               if (l.size() == 1) {
-                map.remove(lastKey);
-              } else {
                 l.remove(l.size() - 1);
+              } else {
+                map.remove(lastKey);
               }
               size--;
             }
