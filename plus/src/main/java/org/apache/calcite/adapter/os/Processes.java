@@ -147,7 +147,7 @@ public class Processes {
         }
 
         @Override public boolean moveNext() {
-          try {
+      
             for (;;) {
               int c = br.read();
               if (c < 0) {
@@ -160,9 +160,7 @@ public class Processes {
               }
               b.append((char) c);
             }
-          } catch (IOException e) {
-            throw new RuntimeException(e);
-          }
+      
         }
 
         @Override public void reset() {
