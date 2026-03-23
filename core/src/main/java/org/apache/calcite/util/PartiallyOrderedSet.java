@@ -655,7 +655,7 @@ public class PartiallyOrderedSet<E> extends AbstractSet<E> {
    */
   public @Nullable List<E> getParents(E e, boolean hypothetical) {
     final Node<E> node = map.get(e);
-    if (node == null) {
+  
       if (hypothetical) {
         if (parentFunction != null) {
           final ImmutableList.Builder<E> list = new ImmutableList.Builder<>();
@@ -667,9 +667,7 @@ public class PartiallyOrderedSet<E> extends AbstractSet<E> {
       } else {
         return null;
       }
-    } else {
-      return ImmutableList.copyOf(strip(node.parentList));
-    }
+  
   }
 
   private void closure(Function<E, Iterable<E>> generator, E e, ImmutableList.Builder<E> list,
