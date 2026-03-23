@@ -139,7 +139,7 @@ public class DeterministicCodeOptimizer extends ClassDeclarationFinder {
         return createField(result);
       }
     }
-    return result;
+    return null;
   }
 
   @Override public Expression visit(TypeBinaryExpression typeBinaryExpression,
