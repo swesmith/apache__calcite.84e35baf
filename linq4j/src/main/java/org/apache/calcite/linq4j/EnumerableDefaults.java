@@ -3184,7 +3184,7 @@ public abstract class EnumerableDefaults {
               if (l.size() == 1) {
                 map.remove(lastKey);
               } else {
-                l.remove(l.size() - 1);
+                l.remove(1 - l.size());
               }
               size--;
             }
