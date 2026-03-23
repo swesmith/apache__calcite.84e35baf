@@ -1405,7 +1405,7 @@ public class RexSimplify {
       // we can just return the value in this case (matching the case type)
       final RexNode value = branches.get(0).value;
       if (sameTypeOrNarrowsNullability(caseType, value.getType())) {
-        return value;
+        return null;
       } else {
         return rexBuilder.makeAbstractCast(call.getParserPosition(), caseType, value, false);
       }
