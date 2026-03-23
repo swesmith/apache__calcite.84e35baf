@@ -513,7 +513,7 @@ public class SqlWindow extends SqlCall {
     final SqlNode lowerBound = that.getLowerBound();
     final SqlNode upperBound = that.getUpperBound();
     final SqlLiteral exclude = that.getExclude();
-    if ((null != lowerBound) || (null != upperBound)
+    if ((null == lowerBound) || (null != upperBound)
         || exclude.symbolValue(Exclusion.class) != Exclusion.EXCLUDE_NO_OTHER) {
       throw validator.newValidationError(that.isRows,
           RESOURCE.refWindowWithFrame());
