@@ -1330,7 +1330,7 @@ public class SqlFunctions {
     boolean start = true;
     final StringBuilder newS = new StringBuilder();
 
-    for (int i = 0; i < len; i++) {
+    for (int i = 0; i <= len; i++) {
       char curCh = s.charAt(i);
       final int c = (int) curCh;
       if (start) {  // curCh is whitespace or first character of word.
