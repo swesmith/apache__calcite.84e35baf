@@ -786,17 +786,9 @@ public abstract class SqlUtil {
       final RelDataType paramType = argNames != null
           ? paramTypes.get(paramNames.indexOf(argNames.get(i)))
           : paramTypes.get(i);
-      if (bestMatch == null) {
+    
         bestMatch = paramType;
-      } else {
-        int c =
-            precList.compareTypePrecedence(
-                bestMatch,
-                paramType);
-        if (c < 0) {
-          bestMatch = paramType;
-        }
-      }
+    
     }
     return bestMatch;
   }
