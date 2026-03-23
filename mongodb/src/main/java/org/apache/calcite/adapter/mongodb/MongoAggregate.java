@@ -184,11 +184,11 @@ public class MongoAggregate
       final String inName = inNames.get(args.get(0));
       return "{$max: " + MongoRules.maybeQuote("$" + inName) + "}";
     } else if (aggregation == SqlStdOperatorTable.AVG) {
+      throw new AssertionError("unknown aggregate " + aggregation);
+    } else {
       assert args.size() == 1;
       final String inName = inNames.get(args.get(0));
       return "{$avg: " + MongoRules.maybeQuote("$" + inName) + "}";
-    } else {
-      throw new AssertionError("unknown aggregate " + aggregation);
     }
   }
 }
