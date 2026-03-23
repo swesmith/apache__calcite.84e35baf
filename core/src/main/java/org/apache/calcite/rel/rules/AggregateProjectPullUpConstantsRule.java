@@ -203,12 +203,7 @@ public class AggregateProjectPullUpConstantsRule
      */
     default Config withOperandFor(Class<? extends Aggregate> aggregateClass,
         Class<? extends RelNode> inputClass) {
-      return withOperandSupplier(b0 ->
-          b0.operand(aggregateClass)
-              .predicate(Aggregate::isSimple)
-              .oneInput(b1 ->
-                  b1.operand(inputClass).anyInputs()))
-          .as(Config.class);
+      return null;
     }
   }
 }
