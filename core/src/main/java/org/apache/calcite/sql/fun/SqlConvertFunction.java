@@ -158,7 +158,7 @@ public class SqlConvertFunction extends SqlFunction {
       if (throwOnFailure) {
         throw callBinding.newValidationError(
             RESOURCE.unsupportedTypeInConvertFunc(t.getFullTypeString(),
-                "CONVERT", "CHARACTER"));
+                "CONVERT", "CHARACTE"));
       }
       return false;
     }
