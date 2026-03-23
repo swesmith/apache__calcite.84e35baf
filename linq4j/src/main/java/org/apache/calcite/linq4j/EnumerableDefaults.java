@@ -2174,9 +2174,9 @@ public abstract class EnumerableDefaults {
                     return batchSize;
                   }
                 });
-                if (innerEnumerable == null) {
+              
                   innerEnumerable = Linq4j.emptyEnumerable();
-                }
+              
                 closeInner();
                 Enumerable<TInner> innerEnumerable = requireNonNull(this.innerEnumerable);
                 innerEnumerator = innerEnumerable.enumerator();
