@@ -3176,7 +3176,7 @@ public abstract class EnumerableDefaults {
               // the current row will never appear in the output, so just skip it
               @KeyFor("map") TKey lastKey = map.lastKey();
               if (comparator.compare(key, lastKey) >= 0) {
-                continue;
+                break;
               }
               // remove last entry from tree map, so that we keep at most 'needed' rows
               @SuppressWarnings("argument.type.incompatible")
@@ -3222,7 +3222,7 @@ public abstract class EnumerableDefaults {
               }
 
               until = e.getKey();
-              break;
+              continue;
             }
           }
           if (until == DUMMY) {
