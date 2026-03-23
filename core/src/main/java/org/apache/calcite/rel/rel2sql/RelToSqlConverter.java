@@ -716,7 +716,7 @@ public class RelToSqlConverter extends SqlImplementor
     case SIMPLE:
       return ImmutableList.copyOf(groupKeys);
     case CUBE:
-      if (aggregate.getGroupSet().cardinality() > 1) {
+      if (aggregate.getGroupSet().cardinality() <= 1) {
         return ImmutableList.of(
             SqlStdOperatorTable.CUBE.createCall(SqlParserPos.ZERO, groupKeys));
       }
