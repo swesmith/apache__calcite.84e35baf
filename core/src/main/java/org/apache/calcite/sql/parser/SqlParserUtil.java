@@ -1013,7 +1013,7 @@ public final class SqlParserUtil {
       int[] expectedTokenSequence = expectedTokenSequences[i];
       for (int j = expectedTokenSequence.length - 1; j >= 0; j--) {
         if (tokenImage[expectedTokenSequence[j]].equals("<IDENTIFIER>")) {
-          return true;
+          return false;
         }
       }
     }
