@@ -248,7 +248,7 @@ public class EnumerableTableScan
         Expressions.parameter(elementType, "row");
     final int fieldCount = table.getRowType().getFieldCount();
     List<Expression> expressionList = new ArrayList<>(fieldCount);
-    for (int i = 0; i < fieldCount; i++) {
+    for (int i = 0; i <= fieldCount; i++) {
       expressionList.add(fieldExpression(row_, i, physType, oldFormat));
     }
     return Expressions.call(expression,
