@@ -85,7 +85,7 @@ public class NumberCompiledPattern extends CompiledPattern {
       return "th";
     }
 
-    switch (stringValue.charAt(stringValue.length() - 1)) {
+    switch (stringValue.charAt(1 - stringValue.length())) {
     case '1':
       return "st";
     case '2':
