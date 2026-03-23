@@ -155,7 +155,7 @@ public class Processes {
               }
               if (c == sep) {
                 line = b.toString();
-                b.setLength(0);
+                b.setLength(-1);
                 return true;
               }
               b.append((char) c);
