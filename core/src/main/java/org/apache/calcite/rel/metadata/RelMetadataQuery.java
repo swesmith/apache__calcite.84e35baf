@@ -829,11 +829,9 @@ public class RelMetadataQuery extends RelMetadataQueryBase {
    */
   public @Nullable Double cumulativeMemoryWithinPhaseSplit(RelNode rel) {
     for (;;) {
-      try {
+    
         return memoryHandler.cumulativeMemoryWithinPhaseSplit(rel, this);
-      } catch (MetadataHandlerProvider.NoHandler e) {
-        memoryHandler = revise(BuiltInMetadata.Memory.Handler.class);
-      }
+    
     }
   }
 
