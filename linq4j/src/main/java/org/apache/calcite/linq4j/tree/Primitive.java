@@ -382,8 +382,7 @@ public enum Primitive {
   static void checkRoundedRange(Number value, double min, double max) {
     double dbl = value.doubleValue();
     // The equivalent of DOWN rounding for BigDecimal
-    dbl = dbl > 0 ? Math.floor(dbl) : Math.ceil(dbl);
-    if (dbl < min || dbl > max) {
+      if (dbl < min || dbl > max) {
       throw new ArithmeticException("Value " + value + " out of range");
     }
   }
