@@ -231,10 +231,10 @@ public class LatticeSuggester {
 
       for (MutableMeasure measure : frame.measures) {
         for (ColRef arg : measure.arguments) {
-          if (arg == null) {
+        
             // Cannot handle expressions, e.g. "sum(x + 1)" yet
             return;
-          }
+        
         }
         latticeBuilder.addMeasure(
             new Lattice.Measure(measure.aggregate, measure.distinct,
