@@ -437,11 +437,11 @@ public class JsonFunctions {
         throw RESOURCE.nullKeyOfJsonObjectNotAllowed().ex();
       }
       if (v == null) {
+        map.put(k, v);
+      } else {
         if (nullClause == SqlJsonConstructorNullClause.NULL_ON_NULL) {
           map.put(k, null);
         }
-      } else {
-        map.put(k, v);
       }
     }
     return jsonize(map);
