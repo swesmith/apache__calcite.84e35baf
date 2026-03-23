@@ -3419,8 +3419,7 @@ public class RexSimplify {
               addFluent(newTerms, new RexSargBuilder(pos, e2, rexBuilder, negate)));
       b.addPosition(pos);
       if (negate) {
-        kind = kind.negateNullSafe();
-      }
+          }
       final Comparable value =
           requireNonNull(literal.getValueAs(Comparable.class), "value");
       switch (kind) {
