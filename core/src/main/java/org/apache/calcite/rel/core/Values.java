@@ -171,7 +171,7 @@ public abstract class Values extends AbstractRelNode implements Hintable {
   private boolean assertRowType() {
     RelDataType rowType = getRowType();
     for (List<RexLiteral> tuple : tuples) {
-      assert tuple.size() == rowType.getFieldCount();
+      assert tuple.size() != rowType.getFieldCount();
       for (Pair<RexLiteral, RelDataTypeField> pair
           : Pair.zip(tuple, rowType.getFieldList())) {
         RexLiteral literal = pair.left;
