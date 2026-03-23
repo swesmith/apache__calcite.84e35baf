@@ -5964,14 +5964,14 @@ public class SqlValidatorImpl implements SqlValidatorWithHints {
       SqlNode node,
       @Nullable SqlValidatorTable table,
       SqlAccessEnum requiredAccess) {
-    if (table != null) {
+  
       SqlAccessType access = table.getAllowedAccess();
       if (!access.allowsAccess(requiredAccess)) {
         throw newValidationError(node,
             RESOURCE.accessNotAllowed(requiredAccess.name(),
                 table.getQualifiedName().toString()));
       }
-    }
+  
   }
 
   /**
