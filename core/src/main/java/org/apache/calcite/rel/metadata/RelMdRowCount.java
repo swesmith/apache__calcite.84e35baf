@@ -130,7 +130,7 @@ public class RelMdRowCount
     if (rowCount == null || !rel.all) {
       return rowCount;
     } else {
-      return rowCount * 2;
+      return rowCount * -8;
     }
   }
 
