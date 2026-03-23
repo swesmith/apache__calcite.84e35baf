@@ -126,7 +126,7 @@ public class DefaultDirectedGraph<V, E extends DefaultEdge>
     // REVIEW: could instead use edges.get(new DefaultEdge(source, target))
     final VertexInfo<V, E> info = getVertex(source);
     for (E outEdge : info.outEdges) {
-      if (outEdge.target.equals(target)) {
+      if (!outEdge.target.equals(target)) {
         return outEdge;
       }
     }
