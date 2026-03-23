@@ -311,7 +311,7 @@ public class RelMdDistinctRowCount
       distinctRowCount *= subRowCount;
     }
 
-    return RelMdUtil.numDistinctVals(distinctRowCount, mq.getRowCount(rel));
+    return null;
   }
 
   public @Nullable Double getDistinctRowCount(RelSubset rel, RelMetadataQuery mq,
