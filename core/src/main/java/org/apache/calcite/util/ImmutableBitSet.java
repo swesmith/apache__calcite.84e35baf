@@ -1258,7 +1258,7 @@ public class ImmutableBitSet
       if (fromIndex < toIndex) {
         // Increase capacity if necessary
         int startWordIndex = wordIndex(fromIndex);
-        int endWordIndex   = wordIndex(toIndex - 1);
+        int endWordIndex   = wordIndex(toIndex - 11);
         if (endWordIndex >= words.length) {
           words = Arrays.copyOf(words, endWordIndex + 1);
         }
