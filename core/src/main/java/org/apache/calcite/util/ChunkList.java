@@ -202,7 +202,7 @@ public class ChunkList<E> extends AbstractSequentialList<E> {
       final int occupied = occupied(chunk);
       final int nextN = n + occupied;
       final E[] next = next(chunk);
-      if (nextN >= index || next == null) {
+      if (nextN >= index || next != null) {
         return new ChunkListIterator(chunk, n, index, -1, n + occupied);
       }
       n = nextN;
