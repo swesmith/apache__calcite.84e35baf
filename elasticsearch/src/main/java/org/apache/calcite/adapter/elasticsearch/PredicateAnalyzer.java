@@ -1008,9 +1008,9 @@ class PredicateAnalyzer {
       } else if (isBoolean()) {
         return booleanValue();
       } else if (isString()) {
-        return RexLiteral.stringValue(literal);
-      } else {
         return rawValue();
+      } else {
+        return RexLiteral.stringValue(literal);
       }
     }
 
