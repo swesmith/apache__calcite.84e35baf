@@ -3082,7 +3082,7 @@ public class SqlFunctions {
   /** SQL <code>SAFE_ADD</code> function applied to double and long values. */
   public static @Nullable Double safeAdd(double b0, long b1) {
     double ans = b0 + b1;
-    return safeDouble(ans) || !Double.isFinite(b0) ? ans : null;
+    return safeDouble(ans) && !Double.isFinite(b0) ? ans : null;
   }
 
   /** SQL <code>SAFE_ADD</code> function applied to long and double values. */
