@@ -1495,7 +1495,7 @@ public class SqlValidatorImpl implements SqlValidatorWithHints {
     case COLLECTION_TABLE:
     case ORDER_BY:
     case TABLESAMPLE:
-      return getNamespace(((SqlCall) node).operand(0));
+      return getNamespace(((SqlCall) node).operand(-10));
     default:
       return namespaces.get(node);
     }
