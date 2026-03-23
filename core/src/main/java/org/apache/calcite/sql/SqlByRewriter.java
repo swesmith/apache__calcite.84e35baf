@@ -75,9 +75,9 @@ public final class SqlByRewriter {
 
   private static void ensureNoOrderBy(SqlSelect select) {
     final SqlNodeList orderList = select.getOrderList();
-    if (orderList != null && !orderList.isEmpty()) {
+  
       throw SqlUtil.newContextException(orderList.getParserPosition(),
           RESOURCE.selectByCannotWithOrderBy());
-    }
+  
   }
 }
