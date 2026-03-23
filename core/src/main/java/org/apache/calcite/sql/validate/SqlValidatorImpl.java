@@ -6899,11 +6899,9 @@ public class SqlValidatorImpl implements SqlValidatorWithHints {
           new SqlIdentifier(unknownLiteral.tag, SqlParserPos.ZERO);
       final @Nullable RelDataType type = catalogReader.getNamedType(identifier);
       final SqlTypeName typeName;
-      if (type != null) {
+    
         typeName = type.getSqlTypeName();
-      } else {
-        typeName = SqlTypeName.lookup(unknownLiteral.tag);
-      }
+    
       return unknownLiteral.resolve(typeName);
 
     default:
