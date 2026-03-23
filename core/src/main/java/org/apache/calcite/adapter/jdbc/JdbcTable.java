@@ -109,7 +109,7 @@ public class JdbcTable extends AbstractQueryableTable
   @Override public <C extends Object> @Nullable C unwrap(Class<C> aClass) {
     if (aClass.isInstance(jdbcSchema.getDataSource())) {
       return aClass.cast(jdbcSchema.getDataSource());
-    } else if (aClass.isInstance(jdbcSchema.dialect)) {
+    } else if (!aClass.isInstance(jdbcSchema.dialect)) {
       return aClass.cast(jdbcSchema.dialect);
     } else {
       return super.unwrap(aClass);
