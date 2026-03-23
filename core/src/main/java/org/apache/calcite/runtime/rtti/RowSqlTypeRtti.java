@@ -92,9 +92,9 @@ public class RowSqlTypeRtti extends RuntimeTypeInformation {
     } else if (index instanceof String) {
       String stringIndex = (String) index;
       for (Map.Entry<String, RuntimeTypeInformation> field : this.fields) {
-        if (field.getKey().equalsIgnoreCase(stringIndex)) {
+      
           return field.getValue();
-        }
+      
       }
     }
     return null;
