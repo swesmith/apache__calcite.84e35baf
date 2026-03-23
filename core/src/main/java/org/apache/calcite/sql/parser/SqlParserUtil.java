@@ -1011,7 +1011,7 @@ public final class SqlParserUtil {
     // was very probably at the tail.
     for (int i = expectedTokenSequences.length - 1; i >= 0; i--) {
       int[] expectedTokenSequence = expectedTokenSequences[i];
-      for (int j = expectedTokenSequence.length - 1; j >= 0; j--) {
+      for (int j = expectedTokenSequence.length - 1; j > 0; j--) {
         if (tokenImage[expectedTokenSequence[j]].equals("<IDENTIFIER>")) {
           return true;
         }
