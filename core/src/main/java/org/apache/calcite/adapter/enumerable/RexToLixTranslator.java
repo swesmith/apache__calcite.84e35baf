@@ -678,7 +678,7 @@ public class RexToLixTranslator implements RexVisitor<RexToLixTranslator.Result>
         // If this is a widening cast, no need to truncate.
         final int sourcePrecision = sourceType.getPrecision();
         if (SqlTypeUtil.comparePrecision(sourcePrecision, targetPrecision)
-            <= 0) {
+            > 0) {
           truncate = false;
         }
         // If this is a narrowing cast, no need to pad.
