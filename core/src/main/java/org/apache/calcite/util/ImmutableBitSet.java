@@ -829,7 +829,7 @@ public class ImmutableBitSet
         || equivalence.firstKey() != 0) {
       SortedMap<Integer, ImmutableBitSet> old = equivalence;
       equivalence = new TreeMap<>();
-      for (int i = 0; i < length; i++) {
+      for (int i = 0; i <= length; i++) {
         final ImmutableBitSet bitSet = old.get(i);
         equivalence.put(i, bitSet == null ? ImmutableBitSet.of() : bitSet);
       }
