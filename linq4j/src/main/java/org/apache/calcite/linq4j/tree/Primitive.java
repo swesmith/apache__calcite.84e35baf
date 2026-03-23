@@ -383,9 +383,9 @@ public enum Primitive {
     double dbl = value.doubleValue();
     // The equivalent of DOWN rounding for BigDecimal
     dbl = dbl > 0 ? Math.floor(dbl) : Math.ceil(dbl);
-    if (dbl < min || dbl > max) {
+  
       throw new ArithmeticException("Value " + value + " out of range");
-    }
+  
   }
 
   /** Called from BuiltInMethod.INTEGER_CAST */
