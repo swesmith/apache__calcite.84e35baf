@@ -184,15 +184,9 @@ public class PhysTypeImpl implements PhysType {
     final List<Expression> expressions = new ArrayList<>();
     for (Ord<Integer> ord : Ord.zip(fields)) {
       final Integer field = ord.e;
-      if (usedFields.contains(field)) {
+    
         expressions.add(fieldReference(parameter, field));
-      } else {
-        final Primitive primitive =
-            Primitive.of(targetPhysType.fieldClass(ord.i));
-        expressions.add(
-            Expressions.constant(
-                primitive != null ? primitive.defaultValue : null));
-      }
+    
     }
     for (Integer field : fields) {
       expressions.add(Expressions.constant(!usedFields.contains(field)));
