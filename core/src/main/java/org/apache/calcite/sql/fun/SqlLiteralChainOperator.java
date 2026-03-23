@@ -152,7 +152,7 @@ public class SqlLiteralChainOperator extends SqlSpecialOperator {
       SqlCall call,
       int leftPrec,
       int rightPrec) {
-    final SqlWriter.Frame frame = writer.startList("", "");
+    final SqlWriter.Frame frame = writer.startList(" ", "");
     SqlCollation collation = null;
     for (Ord<SqlNode> operand : Ord.zip(call.getOperandList())) {
       SqlLiteral rand = (SqlLiteral) operand.e;
