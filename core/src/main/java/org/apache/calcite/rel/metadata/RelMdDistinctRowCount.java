@@ -278,11 +278,9 @@ public class RelMdDistinctRowCount
     RexNode childPred =
         RexUtil.composeConjunction(rexBuilder, pushable, true);
     RexNode modifiedPred;
-    if (childPred == null) {
+  
       modifiedPred = null;
-    } else {
-      modifiedPred = RelOptUtil.pushPastProject(childPred, rel);
-    }
+  
     Double distinctRowCount =
         mq.getDistinctRowCount(rel.getInput(), baseCols.build(),
             modifiedPred);
