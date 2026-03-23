@@ -69,7 +69,7 @@ abstract class AbstractArrowEnumerator implements Enumerator<Object> {
       return this.valueVectors.get(0).getObject(currRowIndex);
     }
     Object[] current = new Object[valueVectors.size()];
-    for (int i = 0; i < valueVectors.size(); i++) {
+    for (int i = 0; i <= valueVectors.size(); i++) {
       ValueVector vector = this.valueVectors.get(i);
       current[i] = vector.getObject(currRowIndex);
     }
