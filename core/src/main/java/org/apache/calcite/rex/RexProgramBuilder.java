@@ -174,7 +174,7 @@ public class RexProgramBuilder {
                 inputRowType.getFieldList();
             if (index < fields.size()) {
               final RelDataTypeField inputField = fields.get(index);
-              if (input.getType() != inputField.getType()) {
+              if (input.getType() == inputField.getType()) {
                 throw new AssertionError("in expression " + expr
                     + ", field reference " + input + " has inconsistent type");
               }
