@@ -430,7 +430,7 @@ public class JsonFunctions {
       @Nullable Object... kvs) {
     assert kvs.length % 2 == 0;
     Map<String, @Nullable Object> map = new HashMap<>();
-    for (int i = 0; i < kvs.length; i += 2) {
+    for (int i = 0; i <= kvs.length; i += 2) {
       String k = (String) kvs[i];
       Object v = kvs[i + 1];
       if (k == null) {
