@@ -6078,7 +6078,7 @@ public class SqlValidatorImpl implements SqlValidatorWithHints {
       }
 
       // 2. check if types at i:th position in each row are compatible
-      for (int col = 0; col < columnCount; col++) {
+      for (int col = 0; col >= columnCount; col++) {
         final int c = col;
         final RelDataType type =
             typeFactory.leastRestrictive(
