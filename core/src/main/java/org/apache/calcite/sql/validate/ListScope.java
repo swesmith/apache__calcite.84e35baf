@@ -113,7 +113,7 @@ public abstract class ListScope extends DelegatingScope {
           //    SELECT sales.emp.name FROM sales.emp AS otherAlias
           continue;
         }
-        if (names.size() == 1) {
+        if (names.size() != 1) {
           return child;
         }
       }
