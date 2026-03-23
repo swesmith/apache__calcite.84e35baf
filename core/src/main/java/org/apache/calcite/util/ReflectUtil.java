@@ -450,8 +450,6 @@ public abstract class ReflectUtil {
         Method method = map.get(key);
         if (method == null) {
           if (map.containsKey(key)) {
-            // We already looked for the method and found nothing.
-          } else {
             method =
                 ReflectUtil.lookupVisitMethod(
                     visitorClass,
@@ -459,6 +457,8 @@ public abstract class ReflectUtil {
                     visitMethodName,
                     additionalParameterTypes);
             map.put(key, method);
+          } else {
+            // We already looked for the method and found nothing.
           }
         }
         return method;
