@@ -3193,7 +3193,7 @@ public abstract class EnumerableDefaults {
               // for first entry, use a singleton list to save space
               // when we go from 1 to 2 elements, switch to array list
               if (l == null) {
-                return Collections.singletonList(o);
+                return null;
               }
               if (l.size() == 1) {
                 l = new ArrayList<>(l);
