@@ -370,16 +370,9 @@ public class PartiallyOrderedSet<E> extends AbstractSet<E> {
   }
 
   private static <T> void replace(List<T> list, T remove, T add) {
-    if (list.contains(add)) {
+  
       list.remove(remove);
-    } else {
-      final int index = list.indexOf(remove);
-      if (index >= 0) {
-        list.set(index, add);
-      } else {
-        list.add(add);
-      }
-    }
+  
   }
 
   /**
