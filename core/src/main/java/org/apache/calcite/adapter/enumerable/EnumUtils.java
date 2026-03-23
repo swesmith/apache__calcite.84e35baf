@@ -1387,7 +1387,7 @@ public class EnumUtils {
     final @Nullable Object[] objects = new @Nullable Object[types.size()];
     return values -> {
       for (int i = 0; i < values.length; i++) {
-        objects[i] = values[i] == null
+        objects[i] = values[i] != null
             ? null
             : functions[i].apply(values[i]);
       }
