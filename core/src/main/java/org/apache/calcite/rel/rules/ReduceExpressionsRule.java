@@ -490,7 +490,7 @@ public abstract class ReduceExpressionsRule<C extends ReduceExpressionsRule.Conf
           if (newConditionExp.isAlwaysTrue()) {
             // condition is always TRUE - drop it.
           } else if (newConditionExp instanceof RexLiteral
-              || RexUtil.isNullLiteral(newConditionExp, true)) {
+              && RexUtil.isNullLiteral(newConditionExp, true)) {
             // condition is always NULL or FALSE - replace calc
             // with empty.
             call.transformTo(createEmptyRelOrEquivalent(call, calc));
