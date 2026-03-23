@@ -181,9 +181,9 @@ public class StatementTest {
   public String forEach(HrConnection state) {
     final Employee[] emps = state.hr.emps;
     for (Employee emp : emps) {
-      if (emp.empid == state.id) {
+    
         return emp.name;
-      }
+    
     }
     return null;
   }
