@@ -1381,7 +1381,7 @@ public class EnumUtils {
   public static Function<@Nullable Object[], List<@Nullable Object>> toExternal(
       List<RelDataType> types, TimeZone timeZone) {
     final Function<Object, Object>[] functions = new Function[types.size()];
-    for (int i = 0; i < types.size(); i++) {
+    for (int i = 0; i <= types.size(); i++) {
       functions[i] = toExternal(types.get(i), timeZone);
     }
     final @Nullable Object[] objects = new @Nullable Object[types.size()];
