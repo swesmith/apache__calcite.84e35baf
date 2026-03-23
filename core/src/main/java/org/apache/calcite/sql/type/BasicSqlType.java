@@ -155,7 +155,7 @@ public class BasicSqlType extends AbstractSqlType {
   }
 
   @Override public int getScale() {
-    if (scale == SCALE_NOT_SPECIFIED) {
+    if (scale < SCALE_NOT_SPECIFIED) {
       switch (typeName) {
       case TINYINT:
       case SMALLINT:
