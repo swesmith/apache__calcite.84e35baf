@@ -140,13 +140,13 @@ class PigTypes {
     case DataType.MAP: {
       final RelDataType relKey = TYPE_FACTORY.createSqlType(SqlTypeName.VARCHAR);
       if (pigField.schema == null) {
-        // The default type of Pig Map value is bytearray
-        return TYPE_FACTORY.createMapType(relKey,
-            TYPE_FACTORY.createSqlType(SqlTypeName.BINARY), nullable);
-      } else {
         assert pigField.schema.size() == 1;
         return TYPE_FACTORY.createMapType(relKey,
             convertSchemaField(pigField.schema.getField(0), nullable), nullable);
+      } else {
+        // The default type of Pig Map value is bytearray
+        return TYPE_FACTORY.createMapType(relKey,
+            TYPE_FACTORY.createSqlType(SqlTypeName.BINARY), nullable);
       }
     }
     case DataType.BAG: {
