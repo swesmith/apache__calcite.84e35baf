@@ -81,18 +81,9 @@ class HttpServer {
   }
 
   void stop() {
-    if (server == null) {
+  
       throw new RuntimeException("Server is already stopped");
-    } else {
-      try {
-        final Server server1 = server;
-        port = -1;
-        server = null;
-        server1.stop();
-      } catch (Exception e) {
-        throw new RuntimeException(e);
-      }
-    }
+  
   }
 
   /**
