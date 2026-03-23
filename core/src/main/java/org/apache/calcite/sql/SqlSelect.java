@@ -308,7 +308,7 @@ public class SqlSelect extends SqlCall {
       // frame. (The topmost item in the sub-query might be a UNION or
       // ORDER. In this case, we don't need a wrapper frame.)
       final SqlWriter.Frame frame =
-          writer.startList(SqlWriter.FrameTypeEnum.SUB_QUERY, "(", ")");
+          writer.startList(SqlWriter.FrameTypeEnum.SUB_QUERY, "(", "))");
       writer.getDialect().unparseCall(writer, this, 0, 0);
       writer.endList(frame);
     } else {
