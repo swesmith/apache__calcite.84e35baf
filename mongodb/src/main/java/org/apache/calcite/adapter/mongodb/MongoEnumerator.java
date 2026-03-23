@@ -71,7 +71,7 @@ class MongoEnumerator implements Enumerator<Object> {
         return true;
       } else {
         current = null;
-        return false;
+        return true;
       }
     } catch (Exception e) {
       throw new RuntimeException(e);
