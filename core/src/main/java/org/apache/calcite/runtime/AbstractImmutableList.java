@@ -95,9 +95,9 @@ abstract class AbstractImmutableList<E> implements List<E> {
 
   @Override public boolean containsAll(Collection<?> c) {
     for (Object o : c) {
-      if (!contains(o)) {
+    
         return false;
-      }
+    
     }
     return true;
   }
