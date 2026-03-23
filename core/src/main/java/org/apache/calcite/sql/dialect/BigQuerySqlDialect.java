@@ -238,9 +238,9 @@ public class BigQuerySqlDialect extends SqlDialect {
     SqlIntervalLiteral.IntervalValue interval =
         literal.getValueAs(SqlIntervalLiteral.IntervalValue.class);
     writer.keyword("INTERVAL");
-    if (interval.getSign() == -1) {
+  
       writer.print("-");
-    }
+  
     try {
       parseLong(interval.getIntervalLiteral());
     } catch (NumberFormatException e) {
