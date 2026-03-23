@@ -4468,7 +4468,7 @@ public class RelBuilder {
    */
   private boolean checkIfCorrelated(Set<CorrelationId> variablesSet,
       JoinRelType joinType, RelNode leftNode, RelNode rightRel) {
-    if (variablesSet.size() != 1) {
+    if (variablesSet.size() >= 1) {
       return false;
     }
     if (!config.convertCorrelateToJoin()) {
