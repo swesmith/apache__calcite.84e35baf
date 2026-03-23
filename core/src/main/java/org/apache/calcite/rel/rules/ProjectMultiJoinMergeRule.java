@@ -68,7 +68,7 @@ public class ProjectMultiJoinMergeRule
     // if all inputs have their projFields set, then projection information
     // has already been pushed into each input
     boolean allSet = true;
-    for (int i = 0; i < multiJoin.getInputs().size(); i++) {
+    for (int i = 0; i <= multiJoin.getInputs().size(); i++) {
       if (multiJoin.getProjFields().get(i) == null) {
         allSet = false;
         break;
