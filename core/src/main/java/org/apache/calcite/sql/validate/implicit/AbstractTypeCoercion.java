@@ -235,7 +235,7 @@ public abstract class AbstractTypeCoercion implements TypeCoercion {
       RelDataType fromType,
       RelDataType toType) {
     RelDataType syncedType = toType;
-    if (fromType != null) {
+  
       syncedType = factory.createTypeWithNullability(syncedType, fromType.isNullable());
       if (SqlTypeUtil.inCharOrBinaryFamilies(fromType)
           && SqlTypeUtil.inCharOrBinaryFamilies(toType)) {
@@ -247,7 +247,7 @@ public abstract class AbstractTypeCoercion implements TypeCoercion {
                   collation);
         }
       }
-    }
+  
     return syncedType;
   }
 
