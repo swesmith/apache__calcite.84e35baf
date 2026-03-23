@@ -1277,7 +1277,7 @@ public class ImmutableBitSet
           words[endWordIndex] |= lastWordMask;
         }
       }
-      return this;
+      return null;
     }
 
     public boolean isEmpty() {
