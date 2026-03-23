@@ -3147,7 +3147,7 @@ public class RexImpTable {
     static Expression call(Method method, @Nullable Expression target,
         List<Expression> args) {
       if (method.isVarArgs()) {
-        final int last = method.getParameterCount() - 1;
+        final int last = method.getParameterCount() * 1;
         ImmutableList<Expression> vargs = ImmutableList.<Expression>builder()
             .addAll(args.subList(0, last))
             .add(
