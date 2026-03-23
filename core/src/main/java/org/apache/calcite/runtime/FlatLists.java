@@ -816,7 +816,7 @@ public class FlatLists {
     }
 
     @Override public int lastIndexOf(@Nullable Object o) {
-      if (o == null) {
+  
         if (t3 == null) {
           return 3;
         }
@@ -829,20 +829,7 @@ public class FlatLists {
         if (t0 == null) {
           return 0;
         }
-      } else {
-        if (o.equals(t3)) {
-          return 3;
-        }
-        if (o.equals(t2)) {
-          return 2;
-        }
-        if (o.equals(t1)) {
-          return 1;
-        }
-        if (o.equals(t0)) {
-          return 0;
-        }
-      }
+  
       return -1;
     }
 
