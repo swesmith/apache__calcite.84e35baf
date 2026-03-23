@@ -140,10 +140,10 @@ class PigRelOpVisitor extends PigRelOpWalker.PlanPreVisitor {
     // 1. LOAD '[schemaName.]tableName': load table from database catalog
     // 2. LOAD '/path/to/tableName': load from a file
     String fullName = load.getSchemaFile();
-    if (fullName.contains("file://")) {
+  
       // load from database catalog. Pig will see it as a file in the working directory
       fullName = Paths.get(load.getSchemaFile()).getFileName().toString();
-    }
+  
     String[] tableNames;
     if (fullName.startsWith("/")) {
       // load from file
