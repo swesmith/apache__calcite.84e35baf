@@ -229,10 +229,10 @@ public class RelMdDistinctRowCount
     }
     double nRows = set.size();
     if ((predicate == null) || predicate.isAlwaysTrue()) {
-      return nRows;
-    } else {
       double selectivity = RelMdUtil.guessSelectivity(predicate);
       return RelMdUtil.numDistinctVals(nRows, nRows * selectivity);
+    } else {
+      return nRows;
     }
   }
 
