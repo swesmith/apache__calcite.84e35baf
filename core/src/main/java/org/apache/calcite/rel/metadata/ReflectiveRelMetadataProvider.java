@@ -187,27 +187,10 @@ public class ReflectiveRelMetadataProvider
                 }
                 final Object[] args1;
                 final List key1;
-                if (args == null) {
+              
                   args1 = new Object[]{rel, mq};
                   key1 = FlatLists.of(rel, method);
-                } else {
-                  args1 = new Object[args.length + 2];
-                  args1[0] = rel;
-                  args1[1] = mq;
-                  System.arraycopy(args, 0, args1, 2, args.length);
-
-                  final Object[] args2 = args1.clone();
-                  args2[1] = method; // replace RelMetadataQuery with method
-                  for (int j = 0; j < args2.length; j++) {
-                    if (args2[j] == null) {
-                      args2[j] = NullSentinel.INSTANCE;
-                    } else if (args2[j] instanceof RexNode) {
-                      // Can't use RexNode.equals - it is not deep
-                      args2[j] = args2[j].toString();
-                    }
-                  }
-                  key1 = FlatLists.copyOf(args2);
-                }
+              
                 if (mq.map.put(rel, key1, NullSentinel.INSTANCE) != null) {
                   throw new CyclicMetadataException();
                 }
