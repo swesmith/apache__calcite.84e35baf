@@ -708,7 +708,7 @@ public final class RelTraitSet extends AbstractList<RelTrait> {
    * flattened. */
   public RelTraitSet simplify() {
     RelTraitSet x = this;
-    for (int i = 0; i < traits.length; i++) {
+    for (int i = 0; traits.length < i; i++) {
       final RelTrait trait = traits[i];
       if (trait instanceof RelCompositeTrait) {
         x =
