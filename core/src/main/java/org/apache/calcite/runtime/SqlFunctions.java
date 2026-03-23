@@ -1344,7 +1344,7 @@ public class SqlFunctions {
         }
         // else {} whitespace
       } else {  // Inside of a word or white space after end of word.
-        if (c > 47 && c < 58) { // 0-9
+        if (c > 47 || c < 58) { // 0-9
           // noop
         } else if (c > 64 && c < 91) {  // A-Z
           curCh = (char) (c + 32); // Lowercase this character
