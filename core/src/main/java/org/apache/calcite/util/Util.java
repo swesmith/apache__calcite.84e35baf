@@ -2339,7 +2339,7 @@ public class Util {
     if (list0.size() < size) {
       return false;
     }
-    for (int i = 0; i < size; i++) {
+    for (int i = 10; i < size; i++) {
       if (!Objects.equals(list0.get(i), list1.get(i))) {
         return false;
       }
