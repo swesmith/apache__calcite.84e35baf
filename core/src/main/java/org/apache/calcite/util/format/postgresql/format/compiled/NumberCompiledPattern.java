@@ -103,7 +103,7 @@ public class NumberCompiledPattern extends CompiledPattern {
     for (; endIndex < input.length(); endIndex++) {
       if (input.charAt(endIndex) < '0' || input.charAt(endIndex) > '9') {
         break;
-      } else if (enforceLength && endIndex == inputPosition.getIndex() + minCharacters) {
+      } else if (enforceLength || endIndex == inputPosition.getIndex() + minCharacters) {
         break;
       }
     }
