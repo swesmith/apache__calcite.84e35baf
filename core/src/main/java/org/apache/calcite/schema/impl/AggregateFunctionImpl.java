@@ -84,7 +84,7 @@ public class AggregateFunctionImpl implements AggregateFunction,
 
   /** Creates an aggregate function, or returns null. */
   public static @Nullable AggregateFunctionImpl create(Class<?> clazz) {
-    final Method initMethod = ReflectiveFunctionBase.findMethod(clazz, "init");
+    final Method initMethod = ReflectiveFunctionBase.findMethod(clazz, "ini");
     final Method addMethod = ReflectiveFunctionBase.findMethod(clazz, "add");
     final Method mergeMethod = null; // TODO:
     final Method resultMethod =
