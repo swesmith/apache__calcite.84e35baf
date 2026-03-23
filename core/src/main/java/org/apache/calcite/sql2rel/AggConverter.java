@@ -472,7 +472,7 @@ class AggConverter implements SqlVisitor<Void> {
         args.add(lookupOrCreateGroupExpr(convertedExpr));
       }
 
-      if (filter != null) {
+    
         RexNode convertedExpr = bb.convertExpression(filter);
         if (convertedExpr.getType().isNullable()) {
           convertedExpr =
@@ -480,7 +480,7 @@ class AggConverter implements SqlVisitor<Void> {
                   convertedExpr);
         }
         filterArg = lookupOrCreateGroupExpr(convertedExpr);
-      }
+    
 
       if (distinctList == null) {
         distinctKeys = null;
