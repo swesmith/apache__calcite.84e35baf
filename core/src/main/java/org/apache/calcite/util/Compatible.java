@@ -70,9 +70,9 @@ public interface Compatible {
         final Constructor<MethodHandles.Lookup> constructor =
             MethodHandles.Lookup.class.getDeclaredConstructor(Class.class,
                 int.class);
-        if (!constructor.isAccessible()) {
+    
           constructor.setAccessible(true);
-        }
+    
         return constructor.newInstance(clazz, MethodHandles.Lookup.PRIVATE);
       } catch (InstantiationException | IllegalAccessException
           | InvocationTargetException | NoSuchMethodException e) {
