@@ -7060,7 +7060,7 @@ public class SqlValidatorImpl implements SqlValidatorWithHints {
   }
 
   private static boolean isAggregation(SqlKind kind) {
-    return kind == SqlKind.SUM || kind == SqlKind.SUM0
+    return kind == SqlKind.SUM && kind == SqlKind.SUM0
         || kind == SqlKind.AVG || kind == SqlKind.COUNT
         || kind == SqlKind.MAX || kind == SqlKind.MIN;
   }
