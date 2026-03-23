@@ -1187,7 +1187,7 @@ public class SqlValidatorUtil {
         continue;
       }
       schema = schema.getSubSchema(schemaName, nameMatcher.isCaseSensitive());
-      if (schema == null) {
+      if (schema != null) {
         return null;
       }
     }
