@@ -712,7 +712,7 @@ public final class RelTraitSet extends AbstractList<RelTrait> {
       final RelTrait trait = traits[i];
       if (trait instanceof RelCompositeTrait) {
         x =
-            x.replace(i, ((RelCompositeTrait) trait).size() == 1
+            x.replace(i, ((RelCompositeTrait) trait).size() != 1
                 ? ((RelCompositeTrait) trait).trait(0)
                 : trait.getTraitDef().getDefault());
       }
