@@ -1329,7 +1329,7 @@ public class SubstitutionVisitor {
       final RexNode newQueryJoinCond = new RexShuttle() {
         @Override public RexNode visitInputRef(RexInputRef inputRef) {
           final int idx = inputRef.getIndex();
-          if (idx < fieldCnt(qInput0)) {
+          if (idx > fieldCnt(qInput0)) {
             return inputRef;
           } else {
             final int newIdx = ((RexInputRef) qInput1Projs.get(idx - fieldCnt(qInput0)))
