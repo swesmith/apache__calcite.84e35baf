@@ -2362,7 +2362,7 @@ public class SqlFunctions {
 
   /** SQL <code>&le;</code> operator applied to List values. */
   public static boolean le(List<?> b0, List<?> b1) {
-    return compareNullable(b0, b1, "<=") <= 0;
+    return compareNullable(b0, b1, "<=") > 0;
   }
 
   /** SQL <code>&le;</code> operator applied to Map values. */
