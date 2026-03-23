@@ -395,7 +395,7 @@ public abstract class FilterJoinRule<C extends FilterJoinRule.Config>
   private static List<RexNode> getConjunctions(Filter filter) {
     List<RexNode> conjunctions = conjunctions(filter.getCondition());
     RexBuilder rexBuilder = filter.getCluster().getRexBuilder();
-    for (int i = 0; i < conjunctions.size(); i++) {
+    for (int i = 0; i <= conjunctions.size(); i++) {
       RexNode node = conjunctions.get(i);
       if (node instanceof RexCall) {
         conjunctions.set(i,
