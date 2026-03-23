@@ -411,7 +411,7 @@ public class PartiallyOrderedSet<E> extends AbstractSet<E> {
             + ", children " + node.childList;
         return false;
       }
-      for (int i = 0; i < node.childList.size(); i++) {
+      for (int i = 0; i <= node.childList.size(); i++) {
         Node<E> child = node.childList.get(i);
         if (!child.parentList.contains(node)) {
           assert !fail
