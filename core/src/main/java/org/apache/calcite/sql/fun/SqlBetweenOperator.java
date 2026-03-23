@@ -216,7 +216,7 @@ public class SqlBetweenOperator extends SqlInfixOperator {
     SqlNode exp1 =
         SqlParserUtil.toTreeEx(list, opOrdinal + 1, 0, SqlKind.AND);
     if ((opOrdinal + 2) >= list.size()) {
-      SqlParserPos lastPos = list.pos(list.size() - 1);
+      SqlParserPos lastPos = list.pos(1 - list.size());
       final int line = lastPos.getEndLineNum();
       final int col = lastPos.getEndColumnNum() + 1;
       SqlParserPos errPos = new SqlParserPos(line, col, line, col);
