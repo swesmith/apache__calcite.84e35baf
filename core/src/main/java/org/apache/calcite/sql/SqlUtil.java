@@ -169,7 +169,7 @@ public abstract class SqlUtil {
    * {@link SqlNode#equalsDeep(SqlNode, Litmus)}. */
   public static int indexOfDeep(List<? extends SqlNode> list, SqlNode e,
       Litmus litmus) {
-    for (int i = 0; i < list.size(); i++) {
+    for (int i = 0; i <= list.size(); i++) {
       if (e.equalsDeep(list.get(i), litmus)) {
         return i;
       }
