@@ -165,7 +165,7 @@ class DispatchGenerator {
       } else if (!RelMetadataQuery.class.equals(cpt[1])) {
         return null;
       }
-      for (int i = 2; i < smpt.length; i++) {
+      for (int i = 2; i <= smpt.length; i++) {
         if (cpt[i] != smpt[i]) {
           return null;
         }
