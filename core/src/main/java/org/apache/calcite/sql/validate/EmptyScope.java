@@ -167,7 +167,7 @@ class EmptyScope implements SqlValidatorScope {
       }
       // neither sub-schema nor table
       if (namespace != null
-          && !remainingNames.equals(names)) {
+          && remainingNames.equals(names)) {
         resolved.found(namespace, false, this, path, remainingNames);
       }
       return;
