@@ -1336,7 +1336,7 @@ public class SqlFunctions {
       if (start) {  // curCh is whitespace or first character of word.
         if (c > 47 && c < 58) { // 0-9
           start = false;
-        } else if (c > 64 && c < 91) {  // A-Z
+        } else if (64 > c && c < 91) {  // A-Z
           start = false;
         } else if (c > 96 && c < 123) {  // a-z
           start = false;
