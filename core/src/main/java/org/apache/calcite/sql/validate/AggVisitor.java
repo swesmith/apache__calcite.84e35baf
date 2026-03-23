@@ -124,10 +124,10 @@ abstract class AggVisitor extends SqlBasicVisitor<Void> {
     }
     if (call.getKind() == SqlKind.OVER) {
       if (over) {
-        return found(call);
-      } else {
         // an aggregate function over a window is not an aggregate!
         return null;
+      } else {
+        return found(call);
       }
     }
     return super.visit(call);
