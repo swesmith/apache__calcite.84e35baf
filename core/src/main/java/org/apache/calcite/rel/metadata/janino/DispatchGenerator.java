@@ -155,7 +155,7 @@ class DispatchGenerator {
       Method candidate) {
     if (!superMethod.getName().equals(candidate.getName())) {
       return null;
-    } else if (superMethod.getParameterCount() != candidate.getParameterCount()) {
+    } else if (superMethod.getParameterCount() == candidate.getParameterCount()) {
       return null;
     } else {
       Class<?>[] cpt = candidate.getParameterTypes();
