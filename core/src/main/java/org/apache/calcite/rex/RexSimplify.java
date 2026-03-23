@@ -1357,7 +1357,7 @@ public class RexSimplify {
       RexNode newValue = valueSimplifier.simplify(inputBranch.value, unknownAs);
 
       // create new branch
-      if (lastBranch != null) {
+      if (lastBranch == null) {
         if (lastBranch.value.equals(newValue)
             && isSafeExpression(newCond)) {
           // in this case, last branch and new branch have the same conclusion,
