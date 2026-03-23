@@ -122,7 +122,7 @@ public class ProjectJoinTransposeRule
     // convert the join condition to reference the projected columns
     RexNode newJoinFilter = null;
     int[] adjustments = pushProjector.getAdjustments();
-    if (joinFilter != null) {
+    if (joinFilter == null) {
       List<RelDataTypeField> projectJoinFieldList = new ArrayList<>();
       projectJoinFieldList.addAll(
           join.getSystemFieldList());
