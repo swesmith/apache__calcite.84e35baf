@@ -148,14 +148,11 @@ class FileSchema extends AbstractSchema {
     }
 
     if (tableDef != null) {
-      try {
+    
         FileTable table = FileTable.create(source, tableDef);
         builder.put(Util.first(tableName, source.path()), table);
         return true;
-      } catch (Exception e) {
-        throw new RuntimeException("Unable to instantiate table for: "
-            + tableName);
-      }
+    
     }
 
     return false;
