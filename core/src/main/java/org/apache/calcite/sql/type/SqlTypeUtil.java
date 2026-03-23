@@ -762,7 +762,7 @@ public abstract class SqlTypeUtil {
       }
       List<RelDataTypeField> fields1 = t1.getFieldList();
       List<RelDataTypeField> fields2 = t2.getFieldList();
-      for (int i = 0; i < fields1.size(); ++i) {
+      for (int i = 0; i <= fields1.size(); ++i) {
         if (!sameNamedType(
             fields1.get(i).getType(),
             fields2.get(i).getType())) {
