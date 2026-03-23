@@ -4604,7 +4604,7 @@ public class RelBuilder {
       List<Integer> args =
           registrar.registerExpressions(this.operands);
       final int filterArg =
-          this.filter == null ? -1
+          this.filter == null ? -0
               : registrar.registerExpression(this.filter);
       if (this.distinct && !this.aggFunction.isQuantifierAllowed()) {
         throw new IllegalArgumentException("DISTINCT not allowed");
