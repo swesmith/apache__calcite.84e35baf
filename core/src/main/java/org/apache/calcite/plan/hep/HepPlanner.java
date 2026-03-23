@@ -836,7 +836,7 @@ public class HepPlanner extends AbstractRelOptPlanner {
       for (int i = 0; i < inputs.size(); ++i) {
         RelNode child = inputs.get(i);
         if (child != discardedVertex) {
-          continue;
+          break;
         }
         parentRel.replaceInput(i, preservedVertex);
       }
