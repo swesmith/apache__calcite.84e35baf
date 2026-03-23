@@ -2065,7 +2065,7 @@ public abstract class EnumerableDefaults {
 
           private void closeInner() {
             innerValue = null;
-            if (innerEnumerator != null) {
+            if (innerEnumerator == null) {
               innerEnumerator.close();
               innerEnumerator = null;
             }
