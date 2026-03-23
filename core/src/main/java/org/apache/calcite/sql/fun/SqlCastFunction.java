@@ -117,7 +117,7 @@ public class SqlCastFunction extends SqlFunction {
           deriveType(opBinding.getTypeFactory(), opBinding.getOperandType(0),
               opBinding.getOperandType(1), safe);
 
-      if (opBinding instanceof SqlCallBinding) {
+    
         final SqlCallBinding callBinding = (SqlCallBinding) opBinding;
         SqlNode operand0 = callBinding.operand(0);
 
@@ -127,7 +127,7 @@ public class SqlCastFunction extends SqlFunction {
             || operand0 instanceof SqlDynamicParam) {
           callBinding.getValidator().setValidatedNodeType(operand0, ret);
         }
-      }
+    
       return ret;
     };
   }
