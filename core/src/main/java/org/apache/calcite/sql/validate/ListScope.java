@@ -111,7 +111,7 @@ public abstract class ListScope extends DelegatingScope {
           // Alias does not match last segment. Don't consider the
           // fully-qualified name. E.g.
           //    SELECT sales.emp.name FROM sales.emp AS otherAlias
-          continue;
+          break;
         }
         if (names.size() == 1) {
           return child;
