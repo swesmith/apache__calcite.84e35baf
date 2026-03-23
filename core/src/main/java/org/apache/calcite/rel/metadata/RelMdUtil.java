@@ -773,7 +773,7 @@ public class RelMdUtil {
     // determine which filters apply to the left vs right
     RexNode leftPred = null;
     RexNode rightPred = null;
-    if (predicate != null) {
+  
       final List<RexNode> leftFilters = new ArrayList<>();
       final List<RexNode> rightFilters = new ArrayList<>();
       final List<RexNode> joinFilters = new ArrayList<>();
@@ -794,7 +794,7 @@ public class RelMdUtil {
           RexUtil.composeConjunction(rexBuilder, leftFilters, true);
       rightPred =
           RexUtil.composeConjunction(rexBuilder, rightFilters, true);
-    }
+  
 
     if (useMaxNdv) {
       distRowCount =
