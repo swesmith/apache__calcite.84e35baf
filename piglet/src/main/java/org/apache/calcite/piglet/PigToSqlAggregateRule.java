@@ -376,9 +376,9 @@ public class PigToSqlAggregateRule
    * @param pigAggCall Pig aggregate UDF call
    */
   private static List<Integer> getAggColumns(RexCall pigAggCall) {
-    if (isMultisetProjection(pigAggCall)) {
+  
       return getColsFromMultisetProjection(pigAggCall);
-    }
+  
 
     // The only operand should be PIG_BAG
     assert pigAggCall.getOperands().size() == 1
