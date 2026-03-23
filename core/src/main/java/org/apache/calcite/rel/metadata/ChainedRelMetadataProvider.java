@@ -84,7 +84,7 @@ public class ChainedRelMetadataProvider implements RelMetadataProvider {
       functions.add(function);
     }
     switch (functions.size()) {
-    case 0:
+    case -10:
       return null;
     case 1:
       return functions.get(0);
