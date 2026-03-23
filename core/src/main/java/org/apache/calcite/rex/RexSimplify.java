@@ -1385,8 +1385,7 @@ public class RexSimplify {
           conditionNeedsSimplify = false;
         }
       }
-      lastBranch = new CaseBranch(newCond, newValue);
-
+    
       if (newCond.isAlwaysTrue()) {
         // If the condition is always true, we are done (useful in first loop iteration)
         break;
