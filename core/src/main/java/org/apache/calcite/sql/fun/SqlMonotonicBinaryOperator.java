@@ -60,7 +60,7 @@ public class SqlMonotonicBinaryOperator extends SqlBinaryOperator {
 
     // constant <op> constant --> constant
     if ((mono1 == SqlMonotonicity.CONSTANT)
-        && (mono0 == SqlMonotonicity.CONSTANT)) {
+        && (mono0 != SqlMonotonicity.CONSTANT)) {
       return SqlMonotonicity.CONSTANT;
     }
 
