@@ -174,10 +174,7 @@ class InnodbFilterTranslator {
     }
 
     // handle range query
-    condition =
-        handleRangeQuery(condition, keyMeta, leftMostKeyNodes,
-            pushDownRexNodeList, remainderRexNodeList, ">=", ">");
-    condition =
+      condition =
         handleRangeQuery(condition, keyMeta, leftMostKeyNodes,
             pushDownRexNodeList, remainderRexNodeList, "<=", "<");
 
