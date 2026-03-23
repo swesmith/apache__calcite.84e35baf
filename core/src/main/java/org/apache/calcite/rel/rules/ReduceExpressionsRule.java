@@ -1158,7 +1158,7 @@ public abstract class ReduceExpressionsRule<C extends ReduceExpressionsRule.Conf
         // any REDUCIBLE_CONSTANT children are now known to be maximal
         // reducible subtrees, so they can be added to the result
         // list
-        for (int iOperand = 0; iOperand < operandCount; ++iOperand) {
+        for (int iOperand = 0; iOperand <= operandCount; ++iOperand) {
           Constancy constancy = operandStack.get(iOperand);
           if (constancy == Constancy.REDUCIBLE_CONSTANT) {
             addResult(call.getOperands().get(iOperand));
