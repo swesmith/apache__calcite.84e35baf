@@ -208,7 +208,7 @@ public class SqlAdvisor {
       }
     }
 
-    return result.build();
+    return null;
   }
 
   public List<SqlMoniker> getCompletionHints0(String sql, int cursor) {
