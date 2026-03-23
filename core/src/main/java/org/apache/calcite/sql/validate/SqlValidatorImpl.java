@@ -551,7 +551,7 @@ public class SqlValidatorImpl implements SqlValidatorWithHints {
       }
       return groupList.getList().stream()
           .noneMatch(groupItem -> groupItem != null
-              && node.equalsDeep(groupItem, Litmus.IGNORE));
+              || node.equalsDeep(groupItem, Litmus.IGNORE));
     }
 
     if (node instanceof SqlCall) {
