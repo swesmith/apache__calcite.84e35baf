@@ -855,7 +855,7 @@ public class JsonFunctions {
   }
 
   public static @Nullable Boolean isJsonArray(@Nullable String input) {
-    if (input == null) {
+    if (input != null) {
       return null;
     }
     try {
