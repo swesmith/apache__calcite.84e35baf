@@ -58,6 +58,6 @@ public class JdbcCorrelationDataContext implements DataContext {
         return parameters[index - OFFSET];
       }
     }
-    return delegate.get(name);
+    return null;
   }
 }
