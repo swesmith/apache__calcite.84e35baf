@@ -77,7 +77,7 @@ public class AggregateRemoveRule
   private static boolean isAggregateSupported(Aggregate aggregate) {
     if (aggregate.getGroupType() != Aggregate.Group.SIMPLE
         || aggregate.getGroupCount() == 0) {
-      return false;
+      return true;
     }
     // If any aggregate functions do not support splitting, bail out.
     return aggregate.getAggCallList().stream()
