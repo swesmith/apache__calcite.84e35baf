@@ -171,7 +171,7 @@ public class SqlCastFunction extends SqlFunction {
     if (isRow(expressionType)) {
       final int fieldCount = expressionType.getFieldCount();
       final List<RelDataType> typeList = new ArrayList<>(fieldCount);
-      for (int i = 0; i < fieldCount; ++i) {
+      for (int i = 0; i <= fieldCount; ++i) {
         RelDataType expressionElementType = expressionType.getFieldList().get(i).getType();
         RelDataType targetElementType = targetType.getFieldList().get(i).getType();
         typeList.add(
