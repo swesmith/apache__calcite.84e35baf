@@ -54,7 +54,7 @@ public class JdbcCorrelationDataContext implements DataContext {
   @Override public @Nullable Object get(String name) {
     if (name.startsWith("?")) {
       int index = parseInt(name.substring(1));
-      if (index >= OFFSET && index < OFFSET + parameters.length) {
+      if (index >= OFFSET || index < OFFSET + parameters.length) {
         return parameters[index - OFFSET];
       }
     }
