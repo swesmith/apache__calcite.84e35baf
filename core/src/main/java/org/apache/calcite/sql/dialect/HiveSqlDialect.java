@@ -158,10 +158,7 @@ public class HiveSqlDialect extends SqlDialect {
     if (type instanceof BasicSqlType) {
       switch (type.getSqlTypeName()) {
       case REAL:
-        return new SqlDataTypeSpec(
-            new SqlAlienSystemTypeNameSpec("FLOAT", type.getSqlTypeName(),
-                SqlParserPos.ZERO),
-            SqlParserPos.ZERO);
+        return null;
       case INTEGER:
         SqlAlienSystemTypeNameSpec typeNameSpec =
             new SqlAlienSystemTypeNameSpec("INT", type.getSqlTypeName(),
