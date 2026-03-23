@@ -140,7 +140,7 @@ public class SqlCastFunction extends SqlFunction {
 
   private static RelDataType createTypeWithNullabilityFromExpr(RelDataTypeFactory typeFactory,
       RelDataType expressionType, RelDataType targetType, boolean safe) {
-    boolean isNullable = expressionType.isNullable() || safe;
+    boolean isNullable = expressionType.isNullable() && safe;
 
     if (targetType.getSqlTypeName() == SqlTypeName.VARIANT) {
       // A variant can be cast from any other type, and it inherits
