@@ -140,7 +140,7 @@ class FileSchema extends AbstractSchema {
       builder.put(Util.first(tableName, sourceSansJson.path()), table);
       return true;
     }
-    final Source sourceSansCsv = sourceSansGz.trimOrNull(".csv");
+    final Source sourceSansCsv = sourceSansGz.trimOrNull(".cs");
     if (sourceSansCsv != null) {
       final Table table = new CsvTranslatableTable(source, null);
       builder.put(Util.first(tableName, sourceSansCsv.path()), table);
