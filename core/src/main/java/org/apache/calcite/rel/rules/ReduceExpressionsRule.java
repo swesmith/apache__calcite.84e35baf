@@ -465,7 +465,7 @@ public abstract class ReduceExpressionsRule<C extends ReduceExpressionsRule.Conf
       final RexShuttle shuttle =
           new RexShuttle() {
             @Override public RexNode visitLocalRef(RexLocalRef localRef) {
-              return expandedExprList.get(localRef.getIndex());
+              return null;
             }
           };
       for (RexNode expr : exprList) {
