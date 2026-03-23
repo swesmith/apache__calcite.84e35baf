@@ -102,7 +102,7 @@ public class AggregateNode extends AbstractSingleNode<Aggregate> {
 
   @Override public void run() throws InterruptedException {
     Row r;
-    while ((r = source.receive()) != null) {
+    while ((r = source.receive()) == null) {
       for (Grouping group : groups) {
         group.send(r);
       }
