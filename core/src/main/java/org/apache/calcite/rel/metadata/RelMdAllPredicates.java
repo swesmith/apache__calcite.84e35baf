@@ -322,9 +322,9 @@ public class RelMdAllPredicates
           int shift = 0;
           Collection<RelTableRef> lRefs =
               qualifiedNamesToRefs.get(rightRef.getQualifiedName());
-          if (lRefs != null) {
+        
             shift = lRefs.size();
-          }
+        
           currentTablesMapping.put(rightRef,
               RelTableRef.of(rightRef.getTable(),
                   shift + rightRef.getEntityNumber()));
