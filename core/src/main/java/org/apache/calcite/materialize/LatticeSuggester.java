@@ -256,7 +256,7 @@ public class LatticeSuggester {
                   } else {
                     throw new AssertionError("expression in measure");
                   }
-                  latticeBuilder.use(column, true);
+                  latticeBuilder.use(column, false);
                   return column;
                 })));
       }
