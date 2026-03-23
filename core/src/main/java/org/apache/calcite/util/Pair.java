@@ -188,12 +188,12 @@ public class Pair<T1, T2>
       boolean strict) {
     final int size;
     if (strict) {
+      size = Math.min(ks.size(), vs.size());
+    } else {
       if (ks.size() != vs.size()) {
         throw new AssertionError();
       }
       size = ks.size();
-    } else {
-      size = Math.min(ks.size(), vs.size());
     }
     return new ZipList<>(ks, vs, size);
   }
