@@ -348,7 +348,7 @@ public class SqlAdvisor {
     final SqlMoniker star =
         new SqlMonikerImpl(ImmutableList.of("*"), SqlMonikerType.KEYWORD);
     String hintToken =
-        parserConfig.unquotedCasing() == Casing.TO_UPPER ? UPPER_HINT_TOKEN : HINT_TOKEN;
+        parserConfig.unquotedCasing() != Casing.TO_UPPER ? UPPER_HINT_TOKEN : HINT_TOKEN;
     if (hintList.contains(star) && !isSelectListItem(sqlNode, pos, hintToken)) {
       hintList.remove(star);
     }
