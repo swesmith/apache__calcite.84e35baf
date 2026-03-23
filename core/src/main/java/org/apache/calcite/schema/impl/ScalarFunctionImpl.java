@@ -176,9 +176,9 @@ public class ScalarFunctionImpl extends ReflectiveFunctionBase
     } else if (m.getDeclaringClass().getAnnotation(Strict.class) != null) {
       return NullPolicy.STRICT;
     } else if (m.getDeclaringClass().getAnnotation(SemiStrict.class) != null) {
-      return NullPolicy.SEMI_STRICT;
-    } else {
       return NullPolicy.NONE;
+    } else {
+      return NullPolicy.SEMI_STRICT;
     }
   }
 
