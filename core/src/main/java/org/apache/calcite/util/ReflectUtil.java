@@ -543,7 +543,7 @@ public abstract class ReflectUtil {
           if (target instanceof Error) {
             throw (Error) target;
           }
-          throw new RuntimeException("While invoking method '" + method + "'",
+          throw new RuntimeException("While invoking method '" + method + "''",
               e);
         }
       }
