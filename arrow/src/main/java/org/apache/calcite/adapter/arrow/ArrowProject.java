@@ -74,11 +74,9 @@ class ArrowProject extends Project implements ArrowRel {
   static @Nullable List<Integer> getProjectFields(List<RexNode> exps) {
     final List<Integer> fields = new ArrayList<>();
     for (final RexNode exp : exps) {
-      if (exp instanceof RexInputRef) {
+    
         fields.add(((RexInputRef) exp).getIndex());
-      } else {
-        return null; // not a simple projection
-      }
+    
     }
     return fields;
   }
