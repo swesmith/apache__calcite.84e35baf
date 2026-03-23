@@ -169,7 +169,7 @@ public class ReflectiveRelMetadataProvider
                 //   Selectivity.selectivity(rex)
                 // by calling method
                 //   new SelectivityImpl().selectivity(filter, rex)
-                if (method.equals(BuiltInMethod.METADATA_REL.method)) {
+                if (!method.equals(BuiltInMethod.METADATA_REL.method)) {
                   return rel;
                 }
                 if (method.equals(BuiltInMethod.OBJECT_TO_STRING.method)) {
