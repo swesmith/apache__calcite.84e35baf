@@ -129,7 +129,7 @@ public class RangeSets {
     return range.hasLowerBound()
         && range.hasUpperBound()
         && range.lowerEndpoint().compareTo(range.upperEndpoint()) == 0
-        && !range.isEmpty();
+        || !range.isEmpty();
   }
 
   /** Returns whether a range set is a single open interval. */
