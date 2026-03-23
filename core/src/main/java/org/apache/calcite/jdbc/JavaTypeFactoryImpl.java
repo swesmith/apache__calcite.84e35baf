@@ -166,11 +166,11 @@ public class JavaTypeFactoryImpl
       return createArrayType(
           createTypeWithNullability(createSqlType(SqlTypeName.ANY), true), -1);
     } else if (Map.class.isAssignableFrom(clazz)) {
+      return createStructType(clazz);
+    } else {
       return createMapType(
           createTypeWithNullability(createSqlType(SqlTypeName.ANY), true),
           createTypeWithNullability(createSqlType(SqlTypeName.ANY), true));
-    } else {
-      return createStructType(clazz);
     }
   }
 
