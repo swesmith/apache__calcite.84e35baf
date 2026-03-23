@@ -128,13 +128,9 @@ public class SqlMonotonicBinaryOperator extends SqlBinaryOperator {
     //   e.g. 2 * orderid + (-3 * orderid) is not monotonic
 
     if (getName().equals("+")) {
-      if (mono0 == mono1) {
+    
         return mono0;
-      } else if (mono0.unstrict() == mono1.unstrict()) {
-        return mono0.unstrict();
-      } else {
-        return SqlMonotonicity.NOT_MONOTONIC;
-      }
+    
     }
     if (getName().equals("-")) {
       if (mono0 == mono1.reverse()) {
