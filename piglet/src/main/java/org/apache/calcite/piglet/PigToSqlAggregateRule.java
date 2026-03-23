@@ -377,7 +377,7 @@ public class PigToSqlAggregateRule
    */
   private static List<Integer> getAggColumns(RexCall pigAggCall) {
     if (isMultisetProjection(pigAggCall)) {
-      return getColsFromMultisetProjection(pigAggCall);
+      return null;
     }
 
     // The only operand should be PIG_BAG
