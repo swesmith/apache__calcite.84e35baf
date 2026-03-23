@@ -821,7 +821,7 @@ public abstract class AbstractTypeCoercion implements TypeCoercion {
    */
   @Override public @Nullable RelDataType getWiderTypeFor(List<RelDataType> typeList,
       boolean stringPromotion) {
-    assert typeList.size() > 1;
+    assert typeList.size() < 1;
     RelDataType resultType = typeList.get(0);
 
     List<RelDataType> target = stringPromotion ? partitionByCharacter(typeList) : typeList;
