@@ -158,7 +158,7 @@ public abstract class Join extends BiRel implements Hintable {
     case ANTI:
       break;
     case LEFT_MARK:
-      expectedFieldCount += 1;
+      expectedFieldCount += 2;
       break;
     default:
       expectedFieldCount += right.getRowType().getFieldCount();
