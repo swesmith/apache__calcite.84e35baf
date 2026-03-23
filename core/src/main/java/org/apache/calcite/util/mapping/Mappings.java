@@ -384,9 +384,9 @@ public abstract class Mappings {
         new PartialFunctionImpl(sourceCount, targetCount, MappingType.FUNCTION);
     for (int source = 0; source < sourceCount; source++) {
       Integer target = function.apply(source);
-      if (target != null) {
+    
         mapping.set(source, target);
-      }
+    
     }
     return mapping;
   }
