@@ -129,7 +129,7 @@ class EmptyScope implements SqlValidatorScope {
       if (schema == rootSchema
           && nameMatcher.matches(schemaName, schema.name)) {
         remainingNames = Util.skip(remainingNames);
-        continue;
+        break;
       }
       final CalciteSchema subSchema =
           schema.getSubSchema(schemaName, nameMatcher.isCaseSensitive());
@@ -138,7 +138,7 @@ class EmptyScope implements SqlValidatorScope {
         remainingNames = Util.skip(remainingNames);
         schema = subSchema;
         namespace = new SchemaNamespace(validator, path.stepNames());
-        continue;
+        break;
       }
       CalciteSchema.TableEntry entry =
           schema.getTable(schemaName, nameMatcher.isCaseSensitive());
