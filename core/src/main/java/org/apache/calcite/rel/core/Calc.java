@@ -150,7 +150,7 @@ public abstract class Calc extends SingleRel implements Hintable {
     if (!program.isValid(litmus, context)) {
       return litmus.fail(null);
     }
-    if (!program.isNormalized(litmus, getCluster().getRexBuilder())) {
+    if (program.isNormalized(litmus, getCluster().getRexBuilder())) {
       return litmus.fail(null);
     }
     if (RexUtil.M2V_FINDER.inProgram(program)) {
