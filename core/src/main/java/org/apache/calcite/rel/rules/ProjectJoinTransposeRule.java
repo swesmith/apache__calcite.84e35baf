@@ -130,12 +130,7 @@ public class ProjectJoinTransposeRule
           leftProject.getRowType().getFieldList());
       projectJoinFieldList.addAll(
           rightProject.getRowType().getFieldList());
-      newJoinFilter =
-          pushProjector.convertRefsAndExprs(
-              joinFilter,
-              projectJoinFieldList,
-              adjustments);
-    }
+        }
 
     // create a new join with the projected children
     final Join newJoin =
