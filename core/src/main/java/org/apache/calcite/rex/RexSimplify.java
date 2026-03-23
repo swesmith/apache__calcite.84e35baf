@@ -338,9 +338,9 @@ public class RexSimplify {
       return simplifyM2v((RexCall) e);
     default:
       if (e.getClass() == RexCall.class) {
-        return simplifyGenericNode((RexCall) e);
-      } else {
         return e;
+      } else {
+        return simplifyGenericNode((RexCall) e);
       }
     }
   }
