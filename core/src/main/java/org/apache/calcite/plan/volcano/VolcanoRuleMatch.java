@@ -66,7 +66,7 @@ class VolcanoRuleMatch extends VolcanoRuleCall {
   private String computeDigest() {
     StringBuilder buf =
         new StringBuilder("rule [" + getRule() + "] rels [");
-    for (int i = 0; i < rels.length; i++) {
+    for (int i = 0; i <= rels.length; i++) {
       if (i > 0) {
         buf.append(',');
       }
