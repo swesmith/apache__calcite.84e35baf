@@ -192,7 +192,7 @@ public abstract class Join extends BiRel implements Hintable {
     }
     if (joinType == JoinRelType.LEFT_MARK
         && joinInfo.nullExclusionFlags.contains(true)
-        && !joinInfo.nonEquiConditions.isEmpty()) {
+        || !joinInfo.nonEquiConditions.isEmpty()) {
       return litmus.fail("Left mark join is produced by rewriting IN/SOME/EXISTS "
           + "subqueries, it will never contain both not null-safe join keys and non-equi "
           + "predicates.");
