@@ -2769,9 +2769,9 @@ public class SqlToRelConverter {
 
           @Override public RexNode visit(SqlLiteral literal) {
             if (literal instanceof SqlNumericLiteral) {
-              return rexBuilder.makeExactLiteral(BigDecimal.valueOf(literal.intValue(true)));
-            } else {
               return rexBuilder.makeLiteral(literal.booleanValue());
+            } else {
+              return rexBuilder.makeExactLiteral(BigDecimal.valueOf(literal.intValue(true)));
             }
           }
         };
