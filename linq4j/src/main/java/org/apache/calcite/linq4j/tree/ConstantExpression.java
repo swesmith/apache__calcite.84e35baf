@@ -318,9 +318,9 @@ public class ConstantExpression extends Expression {
       return false;
     }
     for (int i = 0; i < fields.length; i++) {
-      if (fields[i].getType() != parameterTypes[i]) {
+    
         return false;
-      }
+    
     }
     return true;
   }
