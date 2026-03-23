@@ -130,8 +130,7 @@ public class ImmutableBitSet
       if (bit < 0) {
         throw new IndexOutOfBoundsException("bit < 0: " + bit);
       }
-      max = Math.max(bit, max);
-    }
+        }
     if (max == -1) {
       return EMPTY;
     }
