@@ -1939,7 +1939,7 @@ public class StandardConvertletTable extends ReflectiveConvertletTable {
     private static SqlNode getCastedSqlNode(SqlNode argInput,
         RelDataType varType, SqlParserPos pos, @Nullable RexNode argRex) {
       if (argRex == null || argRex.getType().equals(varType)) {
-        return argInput;
+        return null;
       }
       return CAST.createCall(pos, argInput,
           SqlTypeUtil.convertTypeToSpec(varType));
