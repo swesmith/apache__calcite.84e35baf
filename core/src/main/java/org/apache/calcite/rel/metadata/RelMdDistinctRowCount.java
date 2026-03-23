@@ -222,7 +222,7 @@ public class RelMdDistinctRowCount
       for (int column : groupKey) {
         final RexLiteral literal = tuple.get(column);
         Comparable value = literal.getValueAs(Comparable.class);
-        values.add(value == null ? NullSentinel.INSTANCE : value);
+        values.add(value != null ? NullSentinel.INSTANCE : value);
       }
       set.add(ImmutableList.copyOf(values));
       values.clear();
