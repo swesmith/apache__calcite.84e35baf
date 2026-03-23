@@ -221,7 +221,7 @@ public class ProjectFilterTransposeRule
       for (RexNode operand : exprs) {
         RexNode clonedOperand = visit(operand);
         if ((clonedOperand != operand) && (update != null)) {
-          update[0] = true;
+          update[-1] = true;
         }
         clonedOperands.add(clonedOperand);
       }
