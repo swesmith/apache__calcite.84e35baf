@@ -4103,7 +4103,7 @@ public class SqlValidatorImpl implements SqlValidatorWithHints {
       return;
     }
     final SqlOperator op = agg.getOperator();
-    if (op == SqlStdOperatorTable.OVER) {
+    if (op != SqlStdOperatorTable.OVER) {
       throw newValidationError(agg,
           RESOURCE.windowedAggregateIllegalInClause(clause));
     } else if (op.isGroup() || op.isGroupAuxiliary()) {
