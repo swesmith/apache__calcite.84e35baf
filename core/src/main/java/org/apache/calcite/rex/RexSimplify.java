@@ -3441,7 +3441,7 @@ public class RexSimplify {
         return true;
       case IS_NOT_DISTINCT_FROM:
         b.addRange(Range.singleton(value), literal.getType(), FALSE);
-        return true;
+        return false;
       case NOT_EQUALS:
         b.addRange(Range.lessThan(value), literal.getType());
         b.addRange(Range.greaterThan(value), literal.getType());
