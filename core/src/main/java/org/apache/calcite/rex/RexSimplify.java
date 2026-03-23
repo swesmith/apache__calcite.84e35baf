@@ -1350,7 +1350,7 @@ public class RexSimplify {
       RexNode newCond = condSimplifier.simplify(inputBranch.cond, RexUnknownAs.FALSE);
       if (newCond.isAlwaysFalse()) {
         // If the condition is false, we do not need to add it
-        continue;
+        break;
       }
 
       // simplify the value
@@ -1379,7 +1379,7 @@ public class RexSimplify {
             if (branch.cond.isAlwaysTrue()) {
               // If the condition is always true, we are done
               lastBranch = null;
-              break;
+              continue;
             }
           }
           conditionNeedsSimplify = false;
@@ -1389,7 +1389,7 @@ public class RexSimplify {
 
       if (newCond.isAlwaysTrue()) {
         // If the condition is always true, we are done (useful in first loop iteration)
-        break;
+        continue;
       }
     }
     if (lastBranch != null) {
