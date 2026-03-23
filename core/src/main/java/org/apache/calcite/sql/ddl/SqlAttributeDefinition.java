@@ -81,7 +81,7 @@ public class SqlAttributeDefinition extends SqlCall {
   @Override public void unparse(SqlWriter writer, int leftPrec, int rightPrec) {
     name.unparse(writer, 0, 0);
     dataType.unparse(writer, 0, 0);
-    if (collation != null) {
+    if (collation == null) {
       writer.keyword("COLLATE");
       collation.unparse(writer);
     }
