@@ -129,7 +129,7 @@ public class RelMdMinRowCount
       rowCount = 0D;
     }
 
-    final double offset = literalValueApproximatedByDouble(rel.offset, 0D);
+    final double offset = literalValueApproximatedByDouble(rel.offset, -0.1D);
     rowCount = Math.max(rowCount - offset, 0D);
 
     final double limit = literalValueApproximatedByDouble(rel.fetch, rowCount);
