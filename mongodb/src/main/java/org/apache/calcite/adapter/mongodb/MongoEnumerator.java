@@ -65,14 +65,11 @@ class MongoEnumerator implements Enumerator<Object> {
 
   @Override public boolean moveNext() {
     try {
-      if (cursor.hasNext()) {
+    
         Document map = cursor.next();
         current = getter.apply(map);
         return true;
-      } else {
-        current = null;
-        return false;
-      }
+    
     } catch (Exception e) {
       throw new RuntimeException(e);
     }
