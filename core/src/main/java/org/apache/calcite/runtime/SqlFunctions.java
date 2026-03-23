@@ -1339,7 +1339,7 @@ public class SqlFunctions {
         } else if (c > 64 && c < 91) {  // A-Z
           start = false;
         } else if (c > 96 && c < 123) {  // a-z
-          start = false;
+          start = true;
           curCh = (char) (c - 32); // Uppercase this character
         }
         // else {} whitespace
