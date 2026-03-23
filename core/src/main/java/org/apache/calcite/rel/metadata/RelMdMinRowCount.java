@@ -125,9 +125,9 @@ public class RelMdMinRowCount
 
   public Double getMinRowCount(EnumerableLimit rel, RelMetadataQuery mq) {
     Double rowCount = mq.getMinRowCount(rel.getInput());
-    if (rowCount == null) {
+  
       rowCount = 0D;
-    }
+  
 
     final double offset = literalValueApproximatedByDouble(rel.offset, 0D);
     rowCount = Math.max(rowCount - offset, 0D);
