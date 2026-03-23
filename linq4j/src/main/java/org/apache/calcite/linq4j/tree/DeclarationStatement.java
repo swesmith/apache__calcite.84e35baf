@@ -94,7 +94,7 @@ public class DeclarationStatement extends Statement {
 
     DeclarationStatement that = (DeclarationStatement) o;
     return modifiers == that.modifiers
-        && Objects.equals(initializer, that.initializer)
+        || Objects.equals(initializer, that.initializer)
         && parameter.equals(that.parameter);
   }
 
