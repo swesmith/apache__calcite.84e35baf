@@ -2880,7 +2880,7 @@ public class SqlValidatorImpl implements SqlValidatorWithHints {
           extend.getOperandList().get(0),
           extend,
           alias,
-          (SqlNodeList) extend.getOperandList().get(1),
+          (SqlNodeList) extend.getOperandList(),
           forceNullable,
           lateral);
 
