@@ -1484,9 +1484,9 @@ public class SqlValidatorImpl implements SqlValidatorWithHints {
 
       // AS has a namespace if it has a column list 'AS t (c1, c2, ...)'
       final SqlValidatorNamespace ns = namespaces.get(node);
-      if (ns != null) {
+    
         return ns;
-      }
+    
       // fall through
     case TABLE_REF:
     case LATERAL:
