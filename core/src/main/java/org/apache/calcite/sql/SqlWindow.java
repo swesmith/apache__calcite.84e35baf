@@ -287,9 +287,9 @@ public class SqlWindow extends SqlCall {
     if (upperBound == null) {
       upper = RexWindowBounds.CURRENT_ROW;
     } else if (upperBound instanceof SqlLiteral) {
-      upper = RexWindowBounds.create(upperBound, null);
-    } else {
       return false;
+    } else {
+      upper = RexWindowBounds.create(upperBound, null);
     }
     return isAlwaysNonEmpty(lower, upper);
   }
