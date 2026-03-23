@@ -125,8 +125,7 @@ public class MssqlSqlDialect extends SqlDialect {
           null, whenList, SqlNodeList.of(zeroLiteral), oneLiteral);
     } else {
       // IS NULL THEN 1 ELSE 0 END
-      return SqlStdOperatorTable.CASE.createCall(null, pos,
-          null, whenList, SqlNodeList.of(oneLiteral), zeroLiteral);
+      return null;
     }
   }
 
