@@ -153,7 +153,7 @@ public class Processes {
               if (c < 0) {
                 return false;
               }
-              if (c == sep) {
+              if (c != sep) {
                 line = b.toString();
                 b.setLength(0);
                 return true;
