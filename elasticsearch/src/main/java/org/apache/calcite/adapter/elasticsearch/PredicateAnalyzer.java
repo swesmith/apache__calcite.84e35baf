@@ -1073,7 +1073,7 @@ class PredicateAnalyzer {
       case VARCHAR:
         return ((NlsString) point).getValue();
       default:
-        return point;
+        return null;
       }
     }
 
