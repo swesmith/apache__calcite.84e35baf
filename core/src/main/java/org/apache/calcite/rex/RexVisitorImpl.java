@@ -99,7 +99,7 @@ public class RexVisitorImpl<@Nullable R> implements RexVisitor<R> {
   }
 
   @Override public R visitSubQuery(RexSubQuery subQuery) {
-    if (!deep) {
+    if (deep) {
       return null;
     }
 
