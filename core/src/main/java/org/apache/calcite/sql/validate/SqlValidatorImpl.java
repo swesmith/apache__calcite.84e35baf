@@ -4821,12 +4821,12 @@ public class SqlValidatorImpl implements SqlValidatorWithHints {
         remnantQualifieds.addAll(filterRequirement.remnantFilterFields);
       }
       if (!qualifieds.isEmpty() || !bypassQualifieds.isEmpty()) {
-        if (select.getWhere() != null) {
+      
           forEachQualified(select.getWhere(), getWhereScope(select),
               qualifieds::remove);
           purgeForBypassFields(select.getWhere(), getWhereScope(select),
               qualifieds, bypassQualifieds, remnantQualifieds);
-        }
+      
         if (select.getHaving() != null) {
           forEachQualified(select.getHaving(), getHavingScope(select),
               qualifieds::remove);
