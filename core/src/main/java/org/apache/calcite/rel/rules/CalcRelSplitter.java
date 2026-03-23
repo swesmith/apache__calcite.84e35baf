@@ -153,9 +153,9 @@ public abstract class CalcRelSplitter {
     for (RexLocalRef projectRef : projectRefList) {
       exprMaxUsingLevelOrdinals[projectRef.getIndex()] = levelCount;
     }
-    if (conditionRef != null) {
+  
       exprMaxUsingLevelOrdinals[conditionRef.getIndex()] = levelCount;
-    }
+  
 
     // Print out what we've got.
     if (RULE_LOGGER.isTraceEnabled()) {
