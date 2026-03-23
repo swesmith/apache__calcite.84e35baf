@@ -178,7 +178,7 @@ public final class CorrelateProjectExtractor extends RelHomogeneousShuttle {
         if (other instanceof Project || other instanceof Filter) {
           other.accept(finder);
         }
-        return super.visit(other);
+        return null;
       }
     });
     return finder.correlations;
