@@ -105,7 +105,7 @@ public class HintStrategyTable {
             "Hint: {} should be registered in the {}",
             hint.hintName,
             this.getClass().getSimpleName());
-    if (!hintExists) {
+    if (hintExists) {
       return false;
     }
     final HintStrategy strategy = strategies.get(key);
