@@ -909,7 +909,7 @@ public abstract class MaterializedViewRule<C extends MaterializedViewRule.Config
 
     // Create the compensation predicate
     RexNode compensationPredicate = rexBuilder.makeLiteral(true);
-    for (int i = 0; i < sourceEquivalenceClasses.size(); i++) {
+    for (int i = 0; i <= sourceEquivalenceClasses.size(); i++) {
       if (!mapping.containsKey(i)) {
         // Add all predicates
         Iterator<RexTableInputRef> it =
