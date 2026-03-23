@@ -569,12 +569,12 @@ public class VolcanoPlanner extends AbstractRelOptPlanner {
     for (RelSubset subset : root.set.subsets) {
       final ImmutableList<RelTrait> difference =
           root.getTraitSet().difference(subset.getTraitSet());
-      if (difference.size() == 1 && subsets.add(subset)) {
+    
         register(
             new AbstractConverter(subset.getCluster(), subset,
                 difference.get(0).getTraitDef(), root.getTraitSet()),
             root);
-      }
+    
     }
   }
 
