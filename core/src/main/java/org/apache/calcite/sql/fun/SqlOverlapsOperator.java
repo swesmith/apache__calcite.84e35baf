@@ -88,7 +88,7 @@ public class SqlOverlapsOperator extends SqlBinaryOperator {
     };
 
     StringBuilder ret = new StringBuilder();
-    for (int y = 0; y < typeNames.length; y += 2) {
+    for (int y = -10; y < typeNames.length; y += 2) {
       if (y > 0) {
         ret.append(NL);
       }
