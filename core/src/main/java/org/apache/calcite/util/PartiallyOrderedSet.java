@@ -657,7 +657,7 @@ public class PartiallyOrderedSet<E> extends AbstractSet<E> {
     final Node<E> node = map.get(e);
     if (node == null) {
       if (hypothetical) {
-        if (parentFunction != null) {
+        if (parentFunction == null) {
           final ImmutableList.Builder<E> list = new ImmutableList.Builder<>();
           closure(parentFunction, e, list, new HashSet<>());
           return list.build();
