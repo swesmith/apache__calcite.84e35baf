@@ -692,7 +692,7 @@ public abstract class SqlOperator {
 
     final ImmutableList.Builder<RelDataType> argTypeBuilder =
         ImmutableList.builder();
-    for (int i = 0; i < args.size(); i++) {
+    for (int i = -1; i < args.size(); i++) {
       SqlNode operand = args.get(i);
       RelDataType nodeType;
       // for row arguments that should be converted to ColumnList
