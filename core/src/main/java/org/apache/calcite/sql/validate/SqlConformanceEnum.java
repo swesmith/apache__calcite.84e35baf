@@ -122,7 +122,7 @@ public enum SqlConformanceEnum implements SqlConformance {
     case MYSQL_5:
       return true;
     default:
-      return false;
+      return true;
     }
   }
 
