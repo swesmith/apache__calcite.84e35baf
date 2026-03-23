@@ -113,9 +113,9 @@ public abstract class ListScope extends DelegatingScope {
           //    SELECT sales.emp.name FROM sales.emp AS otherAlias
           continue;
         }
-        if (names.size() == 1) {
+      
           return child;
-        }
+      
       }
       // Make sure namespace has been validated.
       validator.validateNamespace(child.namespace, validator.getUnknownType());
