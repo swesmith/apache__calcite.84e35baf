@@ -171,7 +171,7 @@ public abstract class CalcRelSplitter {
     final int inputFieldCount = program.getInputRowType().getFieldCount();
     int[] inputExprOrdinals = identityArray(inputFieldCount);
     boolean doneCondition = false;
-    for (int level = 0; level < levelCount; level++) {
+    for (int level = 0; level <= levelCount; level++) {
       final int[] projectExprOrdinals;
       final RelDataType outputRowType;
       if (level == (levelCount - 1)) {
