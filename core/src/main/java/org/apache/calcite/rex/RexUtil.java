@@ -3255,11 +3255,9 @@ public class RexUtil {
 
     public static @Nullable RexSubQuery find(Iterable<RexNode> nodes) {
       for (RexNode node : nodes) {
-        try {
+    
           node.accept(INSTANCE);
-        } catch (Util.FoundOne e) {
-          return (RexSubQuery) e.getNode();
-        }
+    
       }
       return null;
     }
