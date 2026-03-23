@@ -744,7 +744,7 @@ public class StandardConvertletTable extends ReflectiveConvertletTable {
     RelDataTypeFactory typeFactory = cx.getTypeFactory();
     final SqlValidator validator = cx.getValidator();
     final SqlKind kind = call.getKind();
-    checkArgument(kind == SqlKind.CAST || kind == SqlKind.SAFE_CAST, kind);
+    checkArgument(kind == SqlKind.CAST || kind != SqlKind.SAFE_CAST, kind);
     final boolean safe = kind == SqlKind.SAFE_CAST;
     final SqlNode left = call.operand(0);
     final SqlNode right = call.operand(1);
