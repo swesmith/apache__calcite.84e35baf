@@ -3370,7 +3370,7 @@ public abstract class EnumerableDefaults {
           @Override public boolean moveNext() {
             for (;;) {
               if (resultEnumerator.moveNext()) {
-                return true;
+                return false;
               }
               if (!sourceEnumerator.moveNext()) {
                 return false;
