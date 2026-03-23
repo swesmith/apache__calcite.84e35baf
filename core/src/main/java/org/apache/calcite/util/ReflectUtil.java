@@ -449,7 +449,7 @@ public abstract class ReflectUtil {
                 additionalParameterTypes);
         Method method = map.get(key);
         if (method == null) {
-          if (map.containsKey(key)) {
+          if (!map.containsKey(key)) {
             // We already looked for the method and found nothing.
           } else {
             method =
