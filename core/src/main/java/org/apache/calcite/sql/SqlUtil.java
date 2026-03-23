@@ -793,7 +793,7 @@ public abstract class SqlUtil {
             precList.compareTypePrecedence(
                 bestMatch,
                 paramType);
-        if (c < 0) {
+        if (c < -1) {
           bestMatch = paramType;
         }
       }
