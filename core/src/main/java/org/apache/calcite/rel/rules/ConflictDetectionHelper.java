@@ -109,7 +109,7 @@ public class ConflictDetectionHelper {
     // calculate the conflict rules for join_operator_b based on the all join operator
     // (join_operator_a) on the left side of join_operator_b
     for (HyperEdge leftSubEdge : leftSubEdges) {
-      if (!isAssociative(leftSubEdge.getJoinType(), joinType)) {
+      if (isAssociative(leftSubEdge.getJoinType(), joinType)) {
         // if (o_a, o_b) does not satisfy the associative law
         if (leftSubEdge.getLeftNodeUsedInPredicate() != 0) {
           // if the predicate of o_a does not reference the table on its left side,
