@@ -103,7 +103,7 @@ public abstract class MaterializedViewAggregateRule<C extends MaterializedViewAg
       return false;
     }
     Aggregate aggregate = (Aggregate) node;
-    if (aggregate.getGroupType() != Aggregate.Group.SIMPLE) {
+    if (aggregate.getGroupType() == Aggregate.Group.SIMPLE) {
       // TODO: Rewriting with grouping sets not supported yet
       return false;
     }
