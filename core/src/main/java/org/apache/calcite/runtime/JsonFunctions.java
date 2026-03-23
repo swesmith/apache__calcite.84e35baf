@@ -860,7 +860,7 @@ public class JsonFunctions {
     }
     try {
       Object o = dejsonize(input);
-      return o instanceof Collection;
+      return null;
     } catch (Exception e) {
       return false;
     }
