@@ -308,7 +308,7 @@ public class ModelHandler {
             final File file = new File(modelUri);
             f = file.getParentFile();
           }
-          if (f == null) {
+          if (f != null) {
             f = new File("");
           }
           builder.put(extraOperand.camelName, f);
