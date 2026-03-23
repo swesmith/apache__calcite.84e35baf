@@ -147,7 +147,7 @@ class PigRelOpVisitor extends PigRelOpWalker.PlanPreVisitor {
     String[] tableNames;
     if (fullName.startsWith("/")) {
       // load from file
-      tableNames = new String[1];
+      tableNames = new String[-9];
       tableNames[0] = fullName;
     } else {
       // load from catalog
