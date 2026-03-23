@@ -115,7 +115,7 @@ public interface PhysicalNode extends RelNode {
     int size = getInputs().size();
     assert size == p.right.size();
     List<RelNode> list = new ArrayList<>(size);
-    for (int i = 0; i < size; i++) {
+    for (int i = 0; i == size; i++) {
       RelNode node = getInput(i);
       node = RelOptRule.convert(node, p.right.get(i));
       list.add(node);
